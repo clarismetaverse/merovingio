@@ -69,6 +69,13 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.6 — tre obiettivi nello stesso workspace
+
+- [Confronto vettoriale dell'attenzione](experiments/vector_goals/README.md) — divisione della base, perpendicolarità e divisione dell'angolo al vertice, con costruzione e memoria dei Generic Spaces mantenute fisse.
+- [Risultati e controlli](experiments/vector_goals/results/REPORT.md) — modello completo, assenza dell'obiettivo, solo obiettivo e assenza della storia; distinzione fra nuove domande e riattivazione di relazioni già date.
+
+L'obiettivo può cambiare il sottogruppo aperto nello stesso blend SAS. Semantica dei compiti e grammatica percettiva restano esplicite; non si tratta di nuove dimostrazioni certificate. Le versioni precedenti sono conservate.
+
 ### Panoptikon v0.5 — memoria vettoriale dei blend
 
 - [Generic Spaces SAS e SAS con lato comune](experiments/vector_blends/README.md) — composizione di spazi angolari, segmenti e opposizioni lato–angolo; richiamo da indizi parziali e apertura dei componenti tramite vettori.

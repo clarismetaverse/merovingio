@@ -1,0 +1,2559 @@
+{
+  "fixed_workspace": {
+    "geometry": {
+      "points": {
+        "p0_1": [
+          9.16,
+          -7.0
+        ],
+        "p0_2": [
+          10.84,
+          -7.0
+        ],
+        "p0_3": [
+          10.3108,
+          -5.53
+        ],
+        "p0_0": [
+          10.074594213508654,
+          -7.0
+        ]
+      },
+      "edges": [
+        {
+          "start": "p0_1",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_2",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_1",
+          "end": "p0_0",
+          "event": "base"
+        },
+        {
+          "start": "p0_0",
+          "end": "p0_2",
+          "event": "base"
+        },
+        {
+          "start": "p0_3",
+          "end": "p0_0",
+          "event": "partition"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+        "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+        "relation": "unequal",
+        "provenance": "given_isosceles"
+      },
+      {
+        "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+        "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+        "relation": "equal",
+        "provenance": "angle_bisection"
+      }
+    ]
+  },
+  "workspace_sha256": "c12ffe54237cbb30777b8c6004e36038f5293963b8fe880888a767e01b3e3569",
+  "fixed_generic_memory_sha256": "576c1e3ff6647011de951af98045a092f77d61b363e2d0f430035474899720db",
+  "goal_input_point_names": {
+    "A": "p0_1",
+    "B": "p0_2",
+    "C": "p0_3",
+    "D": "p0_0"
+  },
+  "goals": [
+    {
+      "label": "divisione_base",
+      "operation": "equal_partition",
+      "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+      "reference": null
+    },
+    {
+      "label": "perpendicolarita",
+      "operation": "perpendicular",
+      "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+      "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+    },
+    {
+      "label": "divisione_angolo_vertice",
+      "operation": "equal_partition",
+      "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+      "reference": null
+    }
+  ],
+  "candidate_pool_size": 1728,
+  "active_history": [
+    "partition"
+  ],
+  "comparisons": [
+    {
+      "mode": "full",
+      "goal_label": "divisione_base",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "divisione_base",
+          "operation": "equal_partition",
+          "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "segment",
+          "whole": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"segment\",\"p0_0\",\"p0_1\"]",
+            "[\"segment\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "p0_0",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.969921875,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"segment\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"segment\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "question_not_fact",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_goal",
+      "goal_label": "divisione_base",
+      "top_candidate_count": 4,
+      "top_focus_count": 3,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "divisione_base",
+          "operation": "equal_partition",
+          "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.9398437500000001,
+          "blend_support": 0.9248046875,
+          "goal": 0.494384765625,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": false,
+        "goal_status": "unaddressed_goal",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "goal_only",
+      "goal_label": "divisione_base",
+      "top_candidate_count": 432,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS",
+        "SAS_shared_side",
+        "SSA_nonincluded_control",
+        "SSA_shared_nonincluded_control"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "divisione_base",
+          "operation": "equal_partition",
+          "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "segment",
+          "whole": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"segment\",\"p0_0\",\"p0_1\"]",
+            "[\"segment\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "p0_0",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 1.0,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"segment\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"segment\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "question_not_fact",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_history",
+      "goal_label": "divisione_base",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "divisione_base",
+          "operation": "equal_partition",
+          "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "segment",
+          "whole": "[\"segment\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"segment\",\"p0_0\",\"p0_1\"]",
+            "[\"segment\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "p0_0",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.96240234375,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"segment\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"segment\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "question_not_fact",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "full",
+      "goal_label": "perpendicolarita",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "perpendicolarita",
+          "operation": "perpendicular",
+          "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+            "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_2",
+            "p0_1"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": true,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "second_tip",
+          "side_role": "side1",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "second_tip",
+              "similarity": 0.5126953125,
+              "margin": 0.48681640625,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "side1",
+              "similarity": 0.492431640625,
+              "margin": 0.474365234375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "operation": "perpendicular",
+            "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+          }
+        },
+        "scores": {
+          "combined": 0.969921875,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+          "right": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "unverified_perpendicularity",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_goal",
+      "goal_label": "perpendicolarita",
+      "top_candidate_count": 4,
+      "top_focus_count": 3,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "perpendicolarita",
+          "operation": "perpendicular",
+          "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.9398437500000001,
+          "blend_support": 0.9248046875,
+          "goal": 0.167236328125,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": false,
+        "goal_status": "unaddressed_goal",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "goal_only",
+      "goal_label": "perpendicolarita",
+      "top_candidate_count": 432,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS",
+        "SAS_shared_side",
+        "SSA_nonincluded_control",
+        "SSA_shared_nonincluded_control"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "perpendicolarita",
+          "operation": "perpendicular",
+          "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+            "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_2",
+            "p0_1"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": true,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "second_tip",
+          "side_role": "side1",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "second_tip",
+              "similarity": 0.5126953125,
+              "margin": 0.48681640625,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "side1",
+              "similarity": 0.492431640625,
+              "margin": 0.474365234375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "operation": "perpendicular",
+            "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+          }
+        },
+        "scores": {
+          "combined": 1.0,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+          "right": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "unverified_perpendicularity",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_history",
+      "goal_label": "perpendicolarita",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "perpendicolarita",
+          "operation": "perpendicular",
+          "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+            "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+          ],
+          "center": "p0_0",
+          "boundaries": [
+            "p0_2",
+            "p0_1"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": true,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "second_tip",
+          "side_role": "side1",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "second_tip",
+              "similarity": 0.5126953125,
+              "margin": 0.48681640625,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "second_tip",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              },
+              "similarity": 0.3916015625,
+              "margin": 0.287109375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "side1",
+              "similarity": 0.492431640625,
+              "margin": 0.474365234375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "operation": "perpendicular",
+            "reference": "[\"segment\",\"p0_1\",\"p0_2\"]"
+          }
+        },
+        "scores": {
+          "combined": 0.96240234375,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]",
+          "right": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "counterevidence": null
+        },
+        "goal_addressed": true,
+        "goal_status": "unverified_perpendicularity",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "full",
+      "goal_label": "divisione_angolo_vertice",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "divisione_angolo_vertice",
+          "operation": "equal_partition",
+          "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.969921875,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": true,
+        "goal_status": "given_reactivation",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_goal",
+      "goal_label": "divisione_angolo_vertice",
+      "top_candidate_count": 4,
+      "top_focus_count": 3,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "divisione_angolo_vertice",
+          "operation": "equal_partition",
+          "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.9398437500000001,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": true,
+        "goal_status": "given_reactivation",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "goal_only",
+      "goal_label": "divisione_angolo_vertice",
+      "top_candidate_count": 432,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS",
+        "SAS_shared_side",
+        "SSA_nonincluded_control",
+        "SSA_shared_nonincluded_control"
+      ],
+      "representative_is_arbitrary_when_tied": true,
+      "representative": {
+        "goal": {
+          "label": "divisione_angolo_vertice",
+          "operation": "equal_partition",
+          "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 1.0,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": true,
+        "goal_status": "given_reactivation",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    },
+    {
+      "mode": "without_history",
+      "goal_label": "divisione_angolo_vertice",
+      "top_candidate_count": 1,
+      "top_focus_count": 1,
+      "top_memories": [
+        "SAS_shared_side"
+      ],
+      "representative_is_arbitrary_when_tied": false,
+      "representative": {
+        "goal": {
+          "label": "divisione_angolo_vertice",
+          "operation": "equal_partition",
+          "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "reference": null
+        },
+        "selected_memory": "SAS_shared_side",
+        "binding_hypothesis": {
+          "left": {
+            "center": "p0_3",
+            "first": "p0_1",
+            "second": "p0_0"
+          },
+          "right": {
+            "center": "p0_3",
+            "first": "p0_2",
+            "second": "p0_0"
+          },
+          "left_site": "included",
+          "right_site": "included"
+        },
+        "focused_partition": {
+          "kind": "angle",
+          "whole": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+          "parts": [
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]"
+          ],
+          "center": "p0_3",
+          "boundaries": [
+            "p0_1",
+            "p0_2"
+          ],
+          "generator": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "straight": false,
+          "events": [
+            "partition"
+          ]
+        },
+        "opened_opposition": {
+          "angle_role": "included",
+          "side_role": "closing",
+          "opening_trace": [
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "angle",
+              "decoded": "included",
+              "similarity": 0.51123046875,
+              "margin": 0.493408203125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "oppositions",
+              "decoded": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "similarity": 0.35693359375,
+              "margin": 0.294189453125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "included",
+              "decoded": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "similarity": 0.376953125,
+              "margin": 0.251220703125,
+              "ties": 1,
+              "cleanup_candidates": 29
+            },
+            {
+              "role": "side",
+              "decoded": "closing",
+              "similarity": 0.48876953125,
+              "margin": 0.4609375,
+              "ties": 1,
+              "cleanup_candidates": 29
+            }
+          ]
+        },
+        "selected_task": {
+          "kind": "task",
+          "slots": {
+            "object": "[\"angle\",\"p0_3\",\"p0_1\",\"p0_2\"]",
+            "operation": "equal_partition"
+          }
+        },
+        "scores": {
+          "combined": 0.96240234375,
+          "blend_support": 0.9248046875,
+          "goal": 1.0,
+          "history": 1.0
+        },
+        "focused_relation": {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "given_reactivation",
+          "counterevidence": "equal"
+        },
+        "goal_addressed": true,
+        "goal_status": "given_reactivation",
+        "evidence": [
+          {
+            "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+            "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+            "relation": "unequal",
+            "provenance": "given_isosceles"
+          },
+          {
+            "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+            "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+            "relation": "equal",
+            "provenance": "angle_bisection"
+          }
+        ],
+        "certified_relations": []
+      }
+    }
+  ]
+}
