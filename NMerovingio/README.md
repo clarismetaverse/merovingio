@@ -69,6 +69,13 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.4 — esperimento vettoriale
+
+- [Prototipo e protocollo](experiments/vector_composition/README.md) — binding ruolo–riempimento, composizione e recupero dei raggruppamenti generati dalla costruzione; prosecuzione dalle partizioni angolari in C e D.
+- [Risultati riproducibili](experiments/vector_composition/results/REPORT.md) — confronto con rimozione dei ruoli, rimozione della genealogia e riferimento simbolico; include scaleno e ceviana arbitraria.
+
+È un esperimento separato dal reasoner e da Jev. La selezione strutturale può suggerire nuove domande, senza certificare uguaglianze; il confronto simbolico riesce anch'esso, quindi non è ancora dimostrato un vantaggio cognitivo dei vettori. Le specifiche v0.2 e v0.3 restano conservate.
+
 ### Panoptikon v0.3 — processo cognitivo
 
 - [Fondamenti v0.3](docs/Merovingio_Panoptikon_Fondamenti_v0_3.md) — spazi di premessa e conclusione, role binding ipotetico, apertura delle Gestalt e propagazione di plausibilità; §7.4 include `target_instantiation_line` e l'obiettivo dell'istanziazione.
