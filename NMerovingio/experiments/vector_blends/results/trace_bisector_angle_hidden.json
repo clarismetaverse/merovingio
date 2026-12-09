@@ -1,0 +1,1971 @@
+{
+  "workspace": {
+    "geometry": {
+      "points": {
+        "p0_1": [
+          9.16,
+          -7.0
+        ],
+        "p0_2": [
+          10.84,
+          -7.0
+        ],
+        "p0_3": [
+          10.0,
+          -5.53
+        ],
+        "p0_0": [
+          10.0,
+          -7.0
+        ]
+      },
+      "edges": [
+        {
+          "start": "p0_1",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_2",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_1",
+          "end": "p0_0",
+          "event": "base"
+        },
+        {
+          "start": "p0_0",
+          "end": "p0_2",
+          "event": "base"
+        },
+        {
+          "start": "p0_3",
+          "end": "p0_0",
+          "event": "partition"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+        "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+        "relation": "equal",
+        "provenance": "given_isosceles"
+      }
+    ]
+  },
+  "evaluation_only": {
+    "case": "bisector_angle_hidden",
+    "variant": 0,
+    "point_names": {
+      "A": "p0_1",
+      "B": "p0_2",
+      "C": "p0_3",
+      "D": "p0_0"
+    },
+    "expected_memory": "SAS_shared_side",
+    "acceptable_centers": [
+      "p0_3"
+    ],
+    "coordinates_used_for_metric_equality": false
+  },
+  "top_ties": 1,
+  "attention_band_count": 2,
+  "selection_is_representative_when_tied": false,
+  "exploration": {
+    "selected_memory": "SSA_shared_nonincluded_control",
+    "attention_score": 0.8671875,
+    "binding_hypothesis": {
+      "left": {
+        "center": "p0_3",
+        "first": "p0_1",
+        "second": "p0_0"
+      },
+      "right": {
+        "center": "p0_3",
+        "first": "p0_2",
+        "second": "p0_0"
+      },
+      "left_site": "first_tip",
+      "right_site": "first_tip"
+    },
+    "cue": {
+      "kind": "relational_blend",
+      "slots": {
+        "angles": {
+          "kind": "angle_space",
+          "slots": {
+            "left_site": "first_tip",
+            "right_site": "first_tip"
+          }
+        },
+        "identity": {
+          "kind": "identity_links",
+          "slots": {
+            "left.side2=right.side2": "same_object"
+          }
+        },
+        "oppositions": {
+          "kind": "opposition_space",
+          "slots": {
+            "first_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "included": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "second_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "second_tip",
+                "side": "side1"
+              }
+            }
+          }
+        },
+        "segments": {
+          "kind": "segment_space",
+          "slots": {
+            "first": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "second": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            }
+          }
+        }
+      }
+    },
+    "openings": {
+      "angles/left_site": [
+        {
+          "role": "angles",
+          "decoded": {
+            "kind": "angle_space",
+            "slots": {
+              "left_site": "first_tip",
+              "measure": "equal",
+              "right_site": "first_tip"
+            }
+          },
+          "similarity": 0.369140625,
+          "margin": 0.14501953125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "left_site",
+          "decoded": "first_tip",
+          "similarity": 0.364501953125,
+          "margin": 0.3427734375,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ],
+      "angles/right_site": [
+        {
+          "role": "angles",
+          "decoded": {
+            "kind": "angle_space",
+            "slots": {
+              "left_site": "first_tip",
+              "measure": "equal",
+              "right_site": "first_tip"
+            }
+          },
+          "similarity": 0.369140625,
+          "margin": 0.14501953125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "right_site",
+          "decoded": "first_tip",
+          "similarity": 0.38671875,
+          "margin": 0.368408203125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ],
+      "angles/measure": [
+        {
+          "role": "angles",
+          "decoded": {
+            "kind": "angle_space",
+            "slots": {
+              "left_site": "first_tip",
+              "measure": "equal",
+              "right_site": "first_tip"
+            }
+          },
+          "similarity": 0.369140625,
+          "margin": 0.14501953125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "measure",
+          "decoded": "equal",
+          "similarity": 0.385986328125,
+          "margin": 0.365966796875,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ],
+      "segments/first/measure": [
+        {
+          "role": "segments",
+          "decoded": {
+            "kind": "segment_space",
+            "slots": {
+              "first": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side1",
+                  "measure": "equal",
+                  "right_role": "side1"
+                }
+              },
+              "second": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side2",
+                  "measure": "equal",
+                  "right_role": "side2"
+                }
+              }
+            }
+          },
+          "similarity": 0.372802734375,
+          "margin": 0.360595703125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "first",
+          "decoded": {
+            "kind": "segment_correspondence",
+            "slots": {
+              "left_role": "side1",
+              "measure": "equal",
+              "right_role": "side1"
+            }
+          },
+          "similarity": 0.483642578125,
+          "margin": 0.180419921875,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "measure",
+          "decoded": "equal",
+          "similarity": 0.36083984375,
+          "margin": 0.330810546875,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ],
+      "segments/second/measure": [
+        {
+          "role": "segments",
+          "decoded": {
+            "kind": "segment_space",
+            "slots": {
+              "first": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side1",
+                  "measure": "equal",
+                  "right_role": "side1"
+                }
+              },
+              "second": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side2",
+                  "measure": "equal",
+                  "right_role": "side2"
+                }
+              }
+            }
+          },
+          "similarity": 0.372802734375,
+          "margin": 0.360595703125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "second",
+          "decoded": {
+            "kind": "segment_correspondence",
+            "slots": {
+              "left_role": "side2",
+              "measure": "equal",
+              "right_role": "side2"
+            }
+          },
+          "similarity": 0.5068359375,
+          "margin": 0.188720703125,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "measure",
+          "decoded": "equal",
+          "similarity": 0.366455078125,
+          "margin": 0.349853515625,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ],
+      "oppositions/first_tip/side": [
+        {
+          "role": "oppositions",
+          "decoded": {
+            "kind": "opposition_space",
+            "slots": {
+              "first_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "first_tip",
+                  "side": "side2"
+                }
+              },
+              "included": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "second_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              }
+            }
+          },
+          "similarity": 0.360107421875,
+          "margin": 0.295166015625,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "first_tip",
+          "decoded": {
+            "kind": "angle_side",
+            "slots": {
+              "angle": "first_tip",
+              "side": "side2"
+            }
+          },
+          "similarity": 0.37451171875,
+          "margin": 0.267822265625,
+          "ties": 1,
+          "cleanup_candidates": 29
+        },
+        {
+          "role": "side",
+          "decoded": "side2",
+          "similarity": 0.48095703125,
+          "margin": 0.4599609375,
+          "ties": 1,
+          "cleanup_candidates": 29
+        }
+      ]
+    },
+    "decoding_errors": [],
+    "questions": [
+      {
+        "left": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+        "right": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+        "proposed_relation": "equal",
+        "status": "question_not_fact",
+        "via": "opened_angle_correspondence",
+        "existing_counterevidence": null
+      }
+    ],
+    "certified_relations": [],
+    "episode": {
+      "kind": "instantiated_blend",
+      "slots": {
+        "generic": {
+          "kind": "relational_blend",
+          "slots": {
+            "angles": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "first_tip",
+                "measure": "equal",
+                "right_site": "first_tip"
+              }
+            },
+            "identity": {
+              "kind": "identity_links",
+              "slots": {
+                "left.side2=right.side2": "same_object"
+              }
+            },
+            "oppositions": {
+              "kind": "opposition_space",
+              "slots": {
+                "first_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "first_tip",
+                    "side": "side2"
+                  }
+                },
+                "included": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "included",
+                    "side": "closing"
+                  }
+                },
+                "second_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "second_tip",
+                    "side": "side1"
+                  }
+                }
+              }
+            },
+            "segments": {
+              "kind": "segment_space",
+              "slots": {
+                "first": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side1",
+                    "measure": "equal",
+                    "right_role": "side1"
+                  }
+                },
+                "second": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side2",
+                    "measure": "equal",
+                    "right_role": "side2"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "left": {
+          "kind": "triangle_instance",
+          "slots": {
+            "angles": {
+              "kind": "angle_bindings",
+              "slots": {
+                "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+              }
+            },
+            "segments": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "vertices": {
+              "kind": "vertex_bindings",
+              "slots": {
+                "center": "p0_3",
+                "first": "p0_1",
+                "second": "p0_0"
+              }
+            }
+          }
+        },
+        "right": {
+          "kind": "triangle_instance",
+          "slots": {
+            "angles": {
+              "kind": "angle_bindings",
+              "slots": {
+                "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+              }
+            },
+            "segments": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "vertices": {
+              "kind": "vertex_bindings",
+              "slots": {
+                "center": "p0_3",
+                "first": "p0_2",
+                "second": "p0_0"
+              }
+            }
+          }
+        }
+      }
+    },
+    "episode_vector_hex": "c429b7d797c954047464189ff7e222626147f8983915519e53ec43b0bf7de8b95fe22c93879c0605fb46bfddd353c7da0a1162f98eea32036813cf6410b37f7f66864acbfe624155768376cb095626463e2f4b12ec885ec2eaea3fd65b3db156f00ff5fdfea3e82d711eff4ff73ad0b9e524a9b64b90a659eb46f0fbb45c4359002bf1463bd3403030479d0443d03742cc1feebff9b9a49dce8bf42c6edb1a21290db40736b785be19c429ae6f79dd02151764f7dce8df3dabe919fb7a2d57f5953070fe25538fa55eba3ff08d3876a25fb5ac7ee05c4fe8070142166bf364d0c192bba9744519cd1a4571df51bf46080265e31025d8496a9902356dfdc0942c4959ba0b3db4d0e4d6943e617d1c5c78013902fb096fbbb5e848bb4ffd81c6dfafb3b1b8afaee08ea955f359467c57070acc96b5ea9d378f31805618b99fa43cf576531edad0bab35b516395f4916dfcd4bbcc6988c71117169707266fc4766cf320fa7dde6a3845a64223c996b79893f7a19cb26316ef7398e545f7962e7e4f9d335699599cc6da7f89e6ea9ed507cf11d33940dfe0ecf23119c52f7b57553a326923c330b85096598de99a79d9892cea73243eac1ad3f806eb5f0db9862230ed2fdf637b4728a988d50d4e2a13ec0d2611d5c3b4a38a8e79efb0f9c77cb3d7bf236f3b2c1846b5fd511d0979e15381491a4703c9ddfa73349fc4e23181f60c084e88849bb12af827a4c1f593fbdf1076ad98be3aab21ef37131e330452281323115ccbe14c2017b4e7141878ca73ff6938def50b0995e551e6dc2e677f8e4d1cc26aa6d277f2407cbf3ed2930b9374f212493a4f9a086b103797247f8ac2307ee4cce82a3cb367b231a96a9a29d624799675f1d5e489ea4b4e292b55d3507961eb32cfa4b5a5489fb4c48bcffb7886a024798ac8e8ea5a2a76e77d118cdc5d36cdaed41525d1a091b7603fb3f4c4d40e1df03398e349975bba0326216bca33deb44c077afc1578cd77a7d112c066aec51a618af016d9ba45aca199868db55891ab8da72f6d353da4663c24f1802b691d8d991953a26a5d478c60f77dfc5f472de3da72b2ff2693e1d24373087afcb264b131ecaca16ca199d3440bd6cc60ff5eacb6e7126b23ee914eb0e740f62be5fd53398da1fc636565b91e6bf6af14eeea30e1be1f1690bc2c21dc6144027d364293ca6ceb59d06a88908a852f537b5dac8be2fd4bdd41c78aef91439eee63fdf50c65653b34b32b198d8385ddab942e3d301c31b9a69ab434307071add2185fc1e63903c19bc4f7d412cd99b2eca26019e8f061c44824bcdb367dac31adefccf6fb31210270743c166b8feb2c7003edcf826b598572038067baf514c3402095942385c535f160bfb66faf0d16890e690caa678e56b865aa22ceb46afc8a313ffec9f53608753d9adde0c7a12d9815d0",
+    "reopened_second_sides": {
+      "left": "[\"segment\",\"p0_0\",\"p0_3\"]",
+      "right": "[\"segment\",\"p0_0\",\"p0_3\"]"
+    },
+    "identity_openings": {
+      "left": [
+        {
+          "role": "left",
+          "decoded": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                  "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_1",
+                  "second": "p0_0"
+                }
+              }
+            }
+          },
+          "similarity": 0.368896484375,
+          "margin": 0.17431640625,
+          "ties": 1,
+          "cleanup_candidates": 58
+        },
+        {
+          "role": "segments",
+          "decoded": {
+            "kind": "segment_bindings",
+            "slots": {
+              "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+              "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+              "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+            }
+          },
+          "similarity": 0.376953125,
+          "margin": 0.210693359375,
+          "ties": 1,
+          "cleanup_candidates": 58
+        },
+        {
+          "role": "side2",
+          "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "similarity": 0.361083984375,
+          "margin": 0.3359375,
+          "ties": 1,
+          "cleanup_candidates": 58
+        }
+      ],
+      "right": [
+        {
+          "role": "right",
+          "decoded": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                  "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_2",
+                  "second": "p0_0"
+                }
+              }
+            }
+          },
+          "similarity": 0.38427734375,
+          "margin": 0.18359375,
+          "ties": 1,
+          "cleanup_candidates": 58
+        },
+        {
+          "role": "segments",
+          "decoded": {
+            "kind": "segment_bindings",
+            "slots": {
+              "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+              "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+              "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+            }
+          },
+          "similarity": 0.378173828125,
+          "margin": 0.213623046875,
+          "ties": 1,
+          "cleanup_candidates": 58
+        },
+        {
+          "role": "side2",
+          "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+          "similarity": 0.36181640625,
+          "margin": 0.3427734375,
+          "ties": 1,
+          "cleanup_candidates": 58
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+        "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+        "relation": "equal",
+        "provenance": "given_isosceles"
+      }
+    ],
+    "construction_history": [
+      {
+        "start": "p0_1",
+        "end": "p0_3",
+        "event": "triangle"
+      },
+      {
+        "start": "p0_2",
+        "end": "p0_3",
+        "event": "triangle"
+      },
+      {
+        "start": "p0_1",
+        "end": "p0_0",
+        "event": "base"
+      },
+      {
+        "start": "p0_0",
+        "end": "p0_2",
+        "event": "base"
+      },
+      {
+        "start": "p0_3",
+        "end": "p0_0",
+        "event": "partition"
+      }
+    ]
+  },
+  "active_memory_explorations": {
+    "SSA_shared_nonincluded_control": {
+      "selected_memory": "SSA_shared_nonincluded_control",
+      "attention_score": 0.8671875,
+      "binding_hypothesis": {
+        "left": {
+          "center": "p0_3",
+          "first": "p0_1",
+          "second": "p0_0"
+        },
+        "right": {
+          "center": "p0_3",
+          "first": "p0_2",
+          "second": "p0_0"
+        },
+        "left_site": "first_tip",
+        "right_site": "first_tip"
+      },
+      "cue": {
+        "kind": "relational_blend",
+        "slots": {
+          "angles": {
+            "kind": "angle_space",
+            "slots": {
+              "left_site": "first_tip",
+              "right_site": "first_tip"
+            }
+          },
+          "identity": {
+            "kind": "identity_links",
+            "slots": {
+              "left.side2=right.side2": "same_object"
+            }
+          },
+          "oppositions": {
+            "kind": "opposition_space",
+            "slots": {
+              "first_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "first_tip",
+                  "side": "side2"
+                }
+              },
+              "included": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "second_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              }
+            }
+          },
+          "segments": {
+            "kind": "segment_space",
+            "slots": {
+              "first": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side1",
+                  "measure": "equal",
+                  "right_role": "side1"
+                }
+              },
+              "second": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side2",
+                  "measure": "equal",
+                  "right_role": "side2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "openings": {
+        "angles/left_site": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "first_tip",
+                "measure": "equal",
+                "right_site": "first_tip"
+              }
+            },
+            "similarity": 0.369140625,
+            "margin": 0.14501953125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "left_site",
+            "decoded": "first_tip",
+            "similarity": 0.364501953125,
+            "margin": 0.3427734375,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "angles/right_site": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "first_tip",
+                "measure": "equal",
+                "right_site": "first_tip"
+              }
+            },
+            "similarity": 0.369140625,
+            "margin": 0.14501953125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "right_site",
+            "decoded": "first_tip",
+            "similarity": 0.38671875,
+            "margin": 0.368408203125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "angles/measure": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "first_tip",
+                "measure": "equal",
+                "right_site": "first_tip"
+              }
+            },
+            "similarity": 0.369140625,
+            "margin": 0.14501953125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.385986328125,
+            "margin": 0.365966796875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "segments/first/measure": [
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_space",
+              "slots": {
+                "first": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side1",
+                    "measure": "equal",
+                    "right_role": "side1"
+                  }
+                },
+                "second": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side2",
+                    "measure": "equal",
+                    "right_role": "side2"
+                  }
+                }
+              }
+            },
+            "similarity": 0.372802734375,
+            "margin": 0.360595703125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "first",
+            "decoded": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "similarity": 0.483642578125,
+            "margin": 0.180419921875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.36083984375,
+            "margin": 0.330810546875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "segments/second/measure": [
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_space",
+              "slots": {
+                "first": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side1",
+                    "measure": "equal",
+                    "right_role": "side1"
+                  }
+                },
+                "second": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side2",
+                    "measure": "equal",
+                    "right_role": "side2"
+                  }
+                }
+              }
+            },
+            "similarity": 0.372802734375,
+            "margin": 0.360595703125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "second",
+            "decoded": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            },
+            "similarity": 0.5068359375,
+            "margin": 0.188720703125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.366455078125,
+            "margin": 0.349853515625,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "oppositions/first_tip/side": [
+          {
+            "role": "oppositions",
+            "decoded": {
+              "kind": "opposition_space",
+              "slots": {
+                "first_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "first_tip",
+                    "side": "side2"
+                  }
+                },
+                "included": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "included",
+                    "side": "closing"
+                  }
+                },
+                "second_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "second_tip",
+                    "side": "side1"
+                  }
+                }
+              }
+            },
+            "similarity": 0.360107421875,
+            "margin": 0.295166015625,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "first_tip",
+            "decoded": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "similarity": 0.37451171875,
+            "margin": 0.267822265625,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "side",
+            "decoded": "side2",
+            "similarity": 0.48095703125,
+            "margin": 0.4599609375,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ]
+      },
+      "decoding_errors": [],
+      "questions": [
+        {
+          "left": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+          "right": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "via": "opened_angle_correspondence",
+          "existing_counterevidence": null
+        }
+      ],
+      "certified_relations": [],
+      "episode": {
+        "kind": "instantiated_blend",
+        "slots": {
+          "generic": {
+            "kind": "relational_blend",
+            "slots": {
+              "angles": {
+                "kind": "angle_space",
+                "slots": {
+                  "left_site": "first_tip",
+                  "measure": "equal",
+                  "right_site": "first_tip"
+                }
+              },
+              "identity": {
+                "kind": "identity_links",
+                "slots": {
+                  "left.side2=right.side2": "same_object"
+                }
+              },
+              "oppositions": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "segments": {
+                "kind": "segment_space",
+                "slots": {
+                  "first": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side1",
+                      "measure": "equal",
+                      "right_role": "side1"
+                    }
+                  },
+                  "second": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side2",
+                      "measure": "equal",
+                      "right_role": "side2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "left": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                  "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_1",
+                  "second": "p0_0"
+                }
+              }
+            }
+          },
+          "right": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                  "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_2",
+                  "second": "p0_0"
+                }
+              }
+            }
+          }
+        }
+      },
+      "episode_vector_hex": "c429b7d797c954047464189ff7e222626147f8983915519e53ec43b0bf7de8b95fe22c93879c0605fb46bfddd353c7da0a1162f98eea32036813cf6410b37f7f66864acbfe624155768376cb095626463e2f4b12ec885ec2eaea3fd65b3db156f00ff5fdfea3e82d711eff4ff73ad0b9e524a9b64b90a659eb46f0fbb45c4359002bf1463bd3403030479d0443d03742cc1feebff9b9a49dce8bf42c6edb1a21290db40736b785be19c429ae6f79dd02151764f7dce8df3dabe919fb7a2d57f5953070fe25538fa55eba3ff08d3876a25fb5ac7ee05c4fe8070142166bf364d0c192bba9744519cd1a4571df51bf46080265e31025d8496a9902356dfdc0942c4959ba0b3db4d0e4d6943e617d1c5c78013902fb096fbbb5e848bb4ffd81c6dfafb3b1b8afaee08ea955f359467c57070acc96b5ea9d378f31805618b99fa43cf576531edad0bab35b516395f4916dfcd4bbcc6988c71117169707266fc4766cf320fa7dde6a3845a64223c996b79893f7a19cb26316ef7398e545f7962e7e4f9d335699599cc6da7f89e6ea9ed507cf11d33940dfe0ecf23119c52f7b57553a326923c330b85096598de99a79d9892cea73243eac1ad3f806eb5f0db9862230ed2fdf637b4728a988d50d4e2a13ec0d2611d5c3b4a38a8e79efb0f9c77cb3d7bf236f3b2c1846b5fd511d0979e15381491a4703c9ddfa73349fc4e23181f60c084e88849bb12af827a4c1f593fbdf1076ad98be3aab21ef37131e330452281323115ccbe14c2017b4e7141878ca73ff6938def50b0995e551e6dc2e677f8e4d1cc26aa6d277f2407cbf3ed2930b9374f212493a4f9a086b103797247f8ac2307ee4cce82a3cb367b231a96a9a29d624799675f1d5e489ea4b4e292b55d3507961eb32cfa4b5a5489fb4c48bcffb7886a024798ac8e8ea5a2a76e77d118cdc5d36cdaed41525d1a091b7603fb3f4c4d40e1df03398e349975bba0326216bca33deb44c077afc1578cd77a7d112c066aec51a618af016d9ba45aca199868db55891ab8da72f6d353da4663c24f1802b691d8d991953a26a5d478c60f77dfc5f472de3da72b2ff2693e1d24373087afcb264b131ecaca16ca199d3440bd6cc60ff5eacb6e7126b23ee914eb0e740f62be5fd53398da1fc636565b91e6bf6af14eeea30e1be1f1690bc2c21dc6144027d364293ca6ceb59d06a88908a852f537b5dac8be2fd4bdd41c78aef91439eee63fdf50c65653b34b32b198d8385ddab942e3d301c31b9a69ab434307071add2185fc1e63903c19bc4f7d412cd99b2eca26019e8f061c44824bcdb367dac31adefccf6fb31210270743c166b8feb2c7003edcf826b598572038067baf514c3402095942385c535f160bfb66faf0d16890e690caa678e56b865aa22ceb46afc8a313ffec9f53608753d9adde0c7a12d9815d0",
+      "reopened_second_sides": {
+        "left": "[\"segment\",\"p0_0\",\"p0_3\"]",
+        "right": "[\"segment\",\"p0_0\",\"p0_3\"]"
+      },
+      "identity_openings": {
+        "left": [
+          {
+            "role": "left",
+            "decoded": {
+              "kind": "triangle_instance",
+              "slots": {
+                "angles": {
+                  "kind": "angle_bindings",
+                  "slots": {
+                    "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                    "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                    "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+                  }
+                },
+                "segments": {
+                  "kind": "segment_bindings",
+                  "slots": {
+                    "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                    "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                    "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                  }
+                },
+                "vertices": {
+                  "kind": "vertex_bindings",
+                  "slots": {
+                    "center": "p0_3",
+                    "first": "p0_1",
+                    "second": "p0_0"
+                  }
+                }
+              }
+            },
+            "similarity": 0.368896484375,
+            "margin": 0.17431640625,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "similarity": 0.376953125,
+            "margin": 0.210693359375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "side2",
+            "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "similarity": 0.361083984375,
+            "margin": 0.3359375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          }
+        ],
+        "right": [
+          {
+            "role": "right",
+            "decoded": {
+              "kind": "triangle_instance",
+              "slots": {
+                "angles": {
+                  "kind": "angle_bindings",
+                  "slots": {
+                    "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                    "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                    "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+                  }
+                },
+                "segments": {
+                  "kind": "segment_bindings",
+                  "slots": {
+                    "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                    "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                    "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                  }
+                },
+                "vertices": {
+                  "kind": "vertex_bindings",
+                  "slots": {
+                    "center": "p0_3",
+                    "first": "p0_2",
+                    "second": "p0_0"
+                  }
+                }
+              }
+            },
+            "similarity": 0.38427734375,
+            "margin": 0.18359375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "similarity": 0.378173828125,
+            "margin": 0.213623046875,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "side2",
+            "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "similarity": 0.36181640625,
+            "margin": 0.3427734375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+          "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+          "relation": "equal",
+          "provenance": "given_isosceles"
+        }
+      ],
+      "construction_history": [
+        {
+          "start": "p0_1",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_2",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_1",
+          "end": "p0_0",
+          "event": "base"
+        },
+        {
+          "start": "p0_0",
+          "end": "p0_2",
+          "event": "base"
+        },
+        {
+          "start": "p0_3",
+          "end": "p0_0",
+          "event": "partition"
+        }
+      ]
+    },
+    "SAS_shared_side": {
+      "selected_memory": "SAS_shared_side",
+      "attention_score": 0.86474609375,
+      "binding_hypothesis": {
+        "left": {
+          "center": "p0_3",
+          "first": "p0_1",
+          "second": "p0_0"
+        },
+        "right": {
+          "center": "p0_3",
+          "first": "p0_2",
+          "second": "p0_0"
+        },
+        "left_site": "included",
+        "right_site": "included"
+      },
+      "cue": {
+        "kind": "relational_blend",
+        "slots": {
+          "angles": {
+            "kind": "angle_space",
+            "slots": {
+              "left_site": "included",
+              "right_site": "included"
+            }
+          },
+          "identity": {
+            "kind": "identity_links",
+            "slots": {
+              "left.side2=right.side2": "same_object"
+            }
+          },
+          "oppositions": {
+            "kind": "opposition_space",
+            "slots": {
+              "first_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "first_tip",
+                  "side": "side2"
+                }
+              },
+              "included": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "included",
+                  "side": "closing"
+                }
+              },
+              "second_tip": {
+                "kind": "angle_side",
+                "slots": {
+                  "angle": "second_tip",
+                  "side": "side1"
+                }
+              }
+            }
+          },
+          "segments": {
+            "kind": "segment_space",
+            "slots": {
+              "first": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side1",
+                  "measure": "equal",
+                  "right_role": "side1"
+                }
+              },
+              "second": {
+                "kind": "segment_correspondence",
+                "slots": {
+                  "left_role": "side2",
+                  "measure": "equal",
+                  "right_role": "side2"
+                }
+              }
+            }
+          }
+        }
+      },
+      "openings": {
+        "angles/left_site": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "included",
+                "measure": "equal",
+                "right_site": "included"
+              }
+            },
+            "similarity": 0.365966796875,
+            "margin": 0.138671875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "left_site",
+            "decoded": "included",
+            "similarity": 0.3857421875,
+            "margin": 0.368408203125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "angles/right_site": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "included",
+                "measure": "equal",
+                "right_site": "included"
+              }
+            },
+            "similarity": 0.365966796875,
+            "margin": 0.138671875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "right_site",
+            "decoded": "included",
+            "similarity": 0.381103515625,
+            "margin": 0.363037109375,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "angles/measure": [
+          {
+            "role": "angles",
+            "decoded": {
+              "kind": "angle_space",
+              "slots": {
+                "left_site": "included",
+                "measure": "equal",
+                "right_site": "included"
+              }
+            },
+            "similarity": 0.365966796875,
+            "margin": 0.138671875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.367431640625,
+            "margin": 0.3486328125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "segments/first/measure": [
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_space",
+              "slots": {
+                "first": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side1",
+                    "measure": "equal",
+                    "right_role": "side1"
+                  }
+                },
+                "second": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side2",
+                    "measure": "equal",
+                    "right_role": "side2"
+                  }
+                }
+              }
+            },
+            "similarity": 0.373046875,
+            "margin": 0.362548828125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "first",
+            "decoded": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "similarity": 0.483642578125,
+            "margin": 0.180419921875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.36083984375,
+            "margin": 0.330810546875,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "segments/second/measure": [
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_space",
+              "slots": {
+                "first": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side1",
+                    "measure": "equal",
+                    "right_role": "side1"
+                  }
+                },
+                "second": {
+                  "kind": "segment_correspondence",
+                  "slots": {
+                    "left_role": "side2",
+                    "measure": "equal",
+                    "right_role": "side2"
+                  }
+                }
+              }
+            },
+            "similarity": 0.373046875,
+            "margin": 0.362548828125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "second",
+            "decoded": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            },
+            "similarity": 0.5068359375,
+            "margin": 0.188720703125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "measure",
+            "decoded": "equal",
+            "similarity": 0.366455078125,
+            "margin": 0.349853515625,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ],
+        "oppositions/included/side": [
+          {
+            "role": "oppositions",
+            "decoded": {
+              "kind": "opposition_space",
+              "slots": {
+                "first_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "first_tip",
+                    "side": "side2"
+                  }
+                },
+                "included": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "included",
+                    "side": "closing"
+                  }
+                },
+                "second_tip": {
+                  "kind": "angle_side",
+                  "slots": {
+                    "angle": "second_tip",
+                    "side": "side1"
+                  }
+                }
+              }
+            },
+            "similarity": 0.35693359375,
+            "margin": 0.294189453125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "included",
+            "decoded": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "similarity": 0.376953125,
+            "margin": 0.251220703125,
+            "ties": 1,
+            "cleanup_candidates": 29
+          },
+          {
+            "role": "side",
+            "decoded": "closing",
+            "similarity": 0.48876953125,
+            "margin": 0.4609375,
+            "ties": 1,
+            "cleanup_candidates": 29
+          }
+        ]
+      },
+      "decoding_errors": [],
+      "questions": [
+        {
+          "left": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "via": "opened_angle_correspondence",
+          "existing_counterevidence": null
+        },
+        {
+          "left": "[\"segment\",\"p0_0\",\"p0_1\"]",
+          "right": "[\"segment\",\"p0_0\",\"p0_2\"]",
+          "proposed_relation": "equal",
+          "status": "question_not_fact",
+          "via": "opened_angle_side_oppositions",
+          "existing_counterevidence": null
+        }
+      ],
+      "certified_relations": [],
+      "episode": {
+        "kind": "instantiated_blend",
+        "slots": {
+          "generic": {
+            "kind": "relational_blend",
+            "slots": {
+              "angles": {
+                "kind": "angle_space",
+                "slots": {
+                  "left_site": "included",
+                  "measure": "equal",
+                  "right_site": "included"
+                }
+              },
+              "identity": {
+                "kind": "identity_links",
+                "slots": {
+                  "left.side2=right.side2": "same_object"
+                }
+              },
+              "oppositions": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "segments": {
+                "kind": "segment_space",
+                "slots": {
+                  "first": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side1",
+                      "measure": "equal",
+                      "right_role": "side1"
+                    }
+                  },
+                  "second": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side2",
+                      "measure": "equal",
+                      "right_role": "side2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "left": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                  "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_1",
+                  "second": "p0_0"
+                }
+              }
+            }
+          },
+          "right": {
+            "kind": "triangle_instance",
+            "slots": {
+              "angles": {
+                "kind": "angle_bindings",
+                "slots": {
+                  "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                  "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                  "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+                }
+              },
+              "segments": {
+                "kind": "segment_bindings",
+                "slots": {
+                  "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                  "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                  "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                }
+              },
+              "vertices": {
+                "kind": "vertex_bindings",
+                "slots": {
+                  "center": "p0_3",
+                  "first": "p0_2",
+                  "second": "p0_0"
+                }
+              }
+            }
+          }
+        }
+      },
+      "episode_vector_hex": "d429b7d797c154047464189df7e2206241c7f8983915599e53ec43b0bffde8b15fe22c938f9e06057b46bfddf251c7da0a1162f98eea3203a8114f4410b37f7e668642cafe624155768376cb895636472c2f4b12ec8c5ec2e8fa3fde5b3db156f20ff5fdfea2e82d711efb4ff73ad0b9e5a4a9b64b90a659eb46f0fbb45c4351002bf1463bd3403030479d0443d03742dc1feebdf9b9ac8dce89f46c6edb0a21390db40736b7a5be19c429ae6f799d0215166477dce8df3debed39fb7a2d57f5953070fa25538fa55cb93ff08d3876a25fb56d7ee05c4be8070142166bf364d0c192bba9744519cd1a4471df51bf46080665e21025d84d6a99023d2dfdc0942c4959ba2b3db4d0e4d6153e617d1c5c78013922fa096ebbb5e8489347fd81c6f7efb3b0b8afaee08ea955f35d477847070acc96b5e89d358f31005618b99fb43cf576531edaf0bab3db59639564906dfcd4bbad6188c61117169707266fc4766cf320da7dde6a3845a64221c99eb79893f7a19cb26316af7390e545f7962e7e4f9d335699519c46da7f8de6ea9ed505cf19d33940dfe0ecf22119852f7a57553a3269214330b85096598de99879c9c92cea71243eac1ad3f806eb5d0db9862230ed2fdf637b4528a9a8d50d4e2a13ec0d2611d583b0a38a8e79efb0f9c77cb3d7bf236f3b2c5846b5fd511c0979e15383491a4703c9ddfa72349fc4e23181f60c084e88c49bb12af827a4c1fd93fbdf1076ad98be3aab21eb37131e330452281323115ccbe14c2015b4e7101878ca73ff6918def50b4995e551e6dc2e677f8e4d1cc26aa6d677f24074bf3ed2930b9374d21249384f9a086b1037d724398ac2307ee4cce8283cbb67b231a96a9a29d604719675f1d5e489ea4b4e392955d3107961eb32cfa4b525488bb4c48bdffb7886a024798a4ce8ea5a2a76e77d118cdcdd36c5aed41525d1a091a7603fb3f4c4d40e1df02398e349975bba0326e16bca33deb44c077aec15788d77a7d152c066aec51a618ef016d9ba45aca599868db55891ab8ea72f6d3539ac663c24f1042b6b1d8d991953a26add478c60f77dfc5f472dc3da32b2ff26d3e1d24273087afcb264b131ecaca16ca199d3440bd6fc60bf5eacb2e3126b23ee914ab0e700f60be5fd53398cb1fc636565b91f6bf6af14eeea30e09e1f1692bc2c21dc6144027d364293ca6ceb59d06a8890cac52f533b5cac8b62fd4fdd41c78aef91439eee61fdf50c65653b34932b198d8385dca9942e3d301d31b9a69ab434307071afd2185f41ee3b03c19bc4f7d4124d9932eca26219e8f061844824bddb267dac21afefccf6fb31210270743c166b8feb2878038dce826b19857203806fbaf514c3402095942385c535f160feb66faf0d16890e690caa678e56ba65aa22ceb46afa8a313ffec9f13608751d9adde0c7a12d9815d0",
+      "reopened_second_sides": {
+        "left": "[\"segment\",\"p0_0\",\"p0_3\"]",
+        "right": "[\"segment\",\"p0_0\",\"p0_3\"]"
+      },
+      "identity_openings": {
+        "left": [
+          {
+            "role": "left",
+            "decoded": {
+              "kind": "triangle_instance",
+              "slots": {
+                "angles": {
+                  "kind": "angle_bindings",
+                  "slots": {
+                    "first_tip": "[\"angle\",\"p0_1\",\"p0_0\",\"p0_3\"]",
+                    "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_1\"]",
+                    "second_tip": "[\"angle\",\"p0_0\",\"p0_1\",\"p0_3\"]"
+                  }
+                },
+                "segments": {
+                  "kind": "segment_bindings",
+                  "slots": {
+                    "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                    "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                    "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                  }
+                },
+                "vertices": {
+                  "kind": "vertex_bindings",
+                  "slots": {
+                    "center": "p0_3",
+                    "first": "p0_1",
+                    "second": "p0_0"
+                  }
+                }
+              }
+            },
+            "similarity": 0.367431640625,
+            "margin": 0.17626953125,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_1\"]",
+                "side1": "[\"segment\",\"p0_1\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "similarity": 0.376953125,
+            "margin": 0.210693359375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "side2",
+            "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "similarity": 0.361083984375,
+            "margin": 0.3359375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          }
+        ],
+        "right": [
+          {
+            "role": "right",
+            "decoded": {
+              "kind": "triangle_instance",
+              "slots": {
+                "angles": {
+                  "kind": "angle_bindings",
+                  "slots": {
+                    "first_tip": "[\"angle\",\"p0_2\",\"p0_0\",\"p0_3\"]",
+                    "included": "[\"angle\",\"p0_3\",\"p0_0\",\"p0_2\"]",
+                    "second_tip": "[\"angle\",\"p0_0\",\"p0_2\",\"p0_3\"]"
+                  }
+                },
+                "segments": {
+                  "kind": "segment_bindings",
+                  "slots": {
+                    "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                    "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                    "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+                  }
+                },
+                "vertices": {
+                  "kind": "vertex_bindings",
+                  "slots": {
+                    "center": "p0_3",
+                    "first": "p0_2",
+                    "second": "p0_0"
+                  }
+                }
+              }
+            },
+            "similarity": 0.3837890625,
+            "margin": 0.181640625,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "segments",
+            "decoded": {
+              "kind": "segment_bindings",
+              "slots": {
+                "closing": "[\"segment\",\"p0_0\",\"p0_2\"]",
+                "side1": "[\"segment\",\"p0_2\",\"p0_3\"]",
+                "side2": "[\"segment\",\"p0_0\",\"p0_3\"]"
+              }
+            },
+            "similarity": 0.378173828125,
+            "margin": 0.213623046875,
+            "ties": 1,
+            "cleanup_candidates": 58
+          },
+          {
+            "role": "side2",
+            "decoded": "[\"segment\",\"p0_0\",\"p0_3\"]",
+            "similarity": 0.36181640625,
+            "margin": 0.3427734375,
+            "ties": 1,
+            "cleanup_candidates": 58
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "left": "[\"segment\",\"p0_1\",\"p0_3\"]",
+          "right": "[\"segment\",\"p0_2\",\"p0_3\"]",
+          "relation": "equal",
+          "provenance": "given_isosceles"
+        }
+      ],
+      "construction_history": [
+        {
+          "start": "p0_1",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_2",
+          "end": "p0_3",
+          "event": "triangle"
+        },
+        {
+          "start": "p0_1",
+          "end": "p0_0",
+          "event": "base"
+        },
+        {
+          "start": "p0_0",
+          "end": "p0_2",
+          "event": "base"
+        },
+        {
+          "start": "p0_3",
+          "end": "p0_0",
+          "event": "partition"
+        }
+      ]
+    }
+  }
+}

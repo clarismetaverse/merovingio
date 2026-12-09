@@ -1,0 +1,258 @@
+{
+  "status": "explicit_seed_memory_not_learned",
+  "memory_sha256": "576c1e3ff6647011de951af98045a092f77d61b363e2d0f430035474899720db",
+  "spaces": {
+    "SAS": {
+      "kind": "relational_blend",
+      "slots": {
+        "angles": {
+          "kind": "angle_space",
+          "slots": {
+            "left_site": "included",
+            "measure": "equal",
+            "right_site": "included"
+          }
+        },
+        "oppositions": {
+          "kind": "opposition_space",
+          "slots": {
+            "first_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "included": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "second_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "second_tip",
+                "side": "side1"
+              }
+            }
+          }
+        },
+        "segments": {
+          "kind": "segment_space",
+          "slots": {
+            "first": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "second": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            }
+          }
+        }
+      }
+    },
+    "SAS_shared_side": {
+      "kind": "relational_blend",
+      "slots": {
+        "angles": {
+          "kind": "angle_space",
+          "slots": {
+            "left_site": "included",
+            "measure": "equal",
+            "right_site": "included"
+          }
+        },
+        "identity": {
+          "kind": "identity_links",
+          "slots": {
+            "left.side2=right.side2": "same_object"
+          }
+        },
+        "oppositions": {
+          "kind": "opposition_space",
+          "slots": {
+            "first_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "included": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "second_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "second_tip",
+                "side": "side1"
+              }
+            }
+          }
+        },
+        "segments": {
+          "kind": "segment_space",
+          "slots": {
+            "first": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "second": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            }
+          }
+        }
+      }
+    },
+    "SSA_nonincluded_control": {
+      "kind": "relational_blend",
+      "slots": {
+        "angles": {
+          "kind": "angle_space",
+          "slots": {
+            "left_site": "first_tip",
+            "measure": "equal",
+            "right_site": "first_tip"
+          }
+        },
+        "oppositions": {
+          "kind": "opposition_space",
+          "slots": {
+            "first_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "included": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "second_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "second_tip",
+                "side": "side1"
+              }
+            }
+          }
+        },
+        "segments": {
+          "kind": "segment_space",
+          "slots": {
+            "first": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "second": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            }
+          }
+        }
+      }
+    },
+    "SSA_shared_nonincluded_control": {
+      "kind": "relational_blend",
+      "slots": {
+        "angles": {
+          "kind": "angle_space",
+          "slots": {
+            "left_site": "first_tip",
+            "measure": "equal",
+            "right_site": "first_tip"
+          }
+        },
+        "identity": {
+          "kind": "identity_links",
+          "slots": {
+            "left.side2=right.side2": "same_object"
+          }
+        },
+        "oppositions": {
+          "kind": "opposition_space",
+          "slots": {
+            "first_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "first_tip",
+                "side": "side2"
+              }
+            },
+            "included": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "included",
+                "side": "closing"
+              }
+            },
+            "second_tip": {
+              "kind": "angle_side",
+              "slots": {
+                "angle": "second_tip",
+                "side": "side1"
+              }
+            }
+          }
+        },
+        "segments": {
+          "kind": "segment_space",
+          "slots": {
+            "first": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side1",
+                "measure": "equal",
+                "right_role": "side1"
+              }
+            },
+            "second": {
+              "kind": "segment_correspondence",
+              "slots": {
+                "left_role": "side2",
+                "measure": "equal",
+                "right_role": "side2"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

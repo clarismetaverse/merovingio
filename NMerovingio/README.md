@@ -69,6 +69,13 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.5 — memoria vettoriale dei blend
+
+- [Generic Spaces SAS e SAS con lato comune](experiments/vector_blends/README.md) — composizione di spazi angolari, segmenti e opposizioni lato–angolo; richiamo da indizi parziali e apertura dei componenti tramite vettori.
+- [Risultati e limiti](experiments/vector_blends/results/REPORT.md) — identità del segmento condiviso, angolo compreso o non compreso, trasferimento alla mediana e perturbazione della codifica.
+
+Questa versione privilegia la rappresentazione vettoriale. La memoria iniziale di Generic Spaces è esplicita, il ranking è vettoriale e le domande generate restano ipotesi. La v0.4 e le specifiche precedenti sono conservate.
+
 ### Panoptikon v0.4 — esperimento vettoriale
 
 - [Prototipo e protocollo](experiments/vector_composition/README.md) — binding ruolo–riempimento, composizione e recupero dei raggruppamenti generati dalla costruzione; prosecuzione dalle partizioni angolari in C e D.
