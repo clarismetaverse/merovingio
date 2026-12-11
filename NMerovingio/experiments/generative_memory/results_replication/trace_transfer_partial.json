@@ -1,0 +1,222 @@
+{
+  "experience": {
+    "roles": {
+      "common": "triangle_pair",
+      "outer_sides": "equal",
+      "shared_sides": "equal",
+      "angle_measure": "equal",
+      "angle_left_site": "included",
+      "angle_right_site": "included",
+      "divider": "angular_pair"
+    },
+    "decoded_roles": {
+      "common": "triangle_pair",
+      "outer_sides": "equal",
+      "shared_sides": "equal",
+      "angle_measure": "equal",
+      "angle_left_site": "included",
+      "angle_right_site": "included",
+      "divider": "angular_pair"
+    },
+    "consolidated_access_score": 0.200927734375,
+    "accessed": true,
+    "outcome": "altitude",
+    "source_witness": "8eaa1299fc6a9053be000f5584bb253832d65ad76e7f1d29dc47b9cce8d9049d",
+    "source_context": "5c8fcf115f1163cca4b396a7b05263c9ed97f99c3b6b1a97f4f8d6319787714f"
+  },
+  "trial": {
+    "condition": "partial",
+    "input_roles": {
+      "[\"segment\",\"w1000_2\",\"w1000_3\"]": {
+        "common": "triangle_pair",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included",
+        "divider": "angular_pair"
+      },
+      "[\"segment\",\"w1002_1\",\"w1002_2\"]": {
+        "common": "triangle_pair",
+        "outer_sides": "unequal",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included",
+        "divider": "angular_pair"
+      },
+      "[\"segment\",\"w1001_0\",\"w1001_2\"]": {
+        "divider": "angular_pair",
+        "common": "triangle_pair",
+        "outer_sides": "unequal",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included"
+      }
+    },
+    "decoded_roles": {
+      "[\"segment\",\"w1000_2\",\"w1000_3\"]": {
+        "common": "triangle_pair",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included",
+        "divider": "angular_pair"
+      },
+      "[\"segment\",\"w1001_0\",\"w1001_2\"]": {
+        "divider": "angular_pair",
+        "common": "triangle_pair",
+        "outer_sides": "unequal",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included"
+      },
+      "[\"segment\",\"w1002_1\",\"w1002_2\"]": {
+        "common": "triangle_pair",
+        "outer_sides": "unequal",
+        "shared_sides": "equal",
+        "angle_measure": "equal",
+        "angle_left_site": "included",
+        "angle_right_site": "included",
+        "divider": "angular_pair"
+      }
+    },
+    "evaluation_target": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+    "results": {
+      "vector": {
+        "only_target": false,
+        "includes_target": false,
+        "top_count": 2,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.735107421875
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.735107421875
+          },
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.731201171875
+          }
+        ]
+      },
+      "vector_flat": {
+        "only_target": false,
+        "includes_target": false,
+        "top_count": 2,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.686279296875
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.686279296875
+          },
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.683837890625
+          }
+        ]
+      },
+      "vector_signed": {
+        "only_target": true,
+        "includes_target": true,
+        "top_count": 1,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.683837890625
+          },
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.37548828125
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.37548828125
+          }
+        ]
+      },
+      "vector_evidence": {
+        "only_target": true,
+        "includes_target": true,
+        "top_count": 1,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.7941720145089286
+          },
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.7246965680803572
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.7246965680803572
+          }
+        ]
+      },
+      "symbolic": {
+        "only_target": true,
+        "includes_target": true,
+        "top_count": 1,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.8571428571428571
+          },
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.7142857142857143
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.7142857142857143
+          }
+        ]
+      },
+      "given_support": {
+        "only_target": false,
+        "includes_target": true,
+        "top_count": 3,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 1
+          },
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 1
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 1
+          }
+        ]
+      },
+      "frozen": {
+        "only_target": false,
+        "includes_target": true,
+        "top_count": 3,
+        "ranking": [
+          {
+            "candidate": "[\"segment\",\"w1000_2\",\"w1000_3\"]",
+            "score": 0.0
+          },
+          {
+            "candidate": "[\"segment\",\"w1002_1\",\"w1002_2\"]",
+            "score": 0.0
+          },
+          {
+            "candidate": "[\"segment\",\"w1001_0\",\"w1001_2\"]",
+            "score": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

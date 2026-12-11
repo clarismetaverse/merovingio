@@ -69,6 +69,12 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.7 — formazione e memoria dei Generic Spaces
+
+- [Esperimento e protocollo](experiments/generative_memory/README.md) per formare un nuovo gruppo durante l'esplorazione, aggiornare i vettori degli elementi e consolidare i ruoli verificati.
+- [Il percorso di CD](experiments/generative_memory/ESEMPIO.md) segue la formazione delle due partizioni, la domanda sugli angoli in D e il successivo controllo SAS.
+- [Risultati](experiments/generative_memory/results/REPORT.md) e [replica](experiments/generative_memory/results_replication/REPORT.md) confrontano aggiornamento, memoria congelata, percorso diretto e indice simbolico.
+
 ### Panoptikon v0.6 — tre obiettivi nello stesso workspace
 
 - [Confronto vettoriale dell'attenzione](experiments/vector_goals/README.md) — divisione della base, perpendicolarità e divisione dell'angolo al vertice, con costruzione e memoria dei Generic Spaces mantenute fisse.

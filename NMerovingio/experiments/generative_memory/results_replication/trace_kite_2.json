@@ -1,0 +1,3181 @@
+{
+  "evaluation_labels": {
+    "A": "w0_1",
+    "B": "w0_8",
+    "C": "w0_10",
+    "D": "w0_9"
+  },
+  "initial_workspace": {
+    "geometry": {
+      "points": {
+        "w0_1": [
+          19.16,
+          -14.0
+        ],
+        "w0_8": [
+          20.84,
+          -14.0
+        ],
+        "w0_10": [
+          20.0,
+          -12.530000000000001
+        ],
+        "w0_9": [
+          20.0,
+          -14.9555
+        ],
+        "w0_0": [
+          73.15762662266098,
+          -15.710168153095635
+        ],
+        "w0_2": [
+          66.84237337733902,
+          -12.289831846904365
+        ],
+        "w0_6": [
+          72.56977648401673,
+          -9.255206556424753
+        ],
+        "w0_11": [
+          70.0,
+          -14.0
+        ],
+        "w0_3": [
+          118.54973444604867,
+          -14.314620124947936
+        ],
+        "w0_5": [
+          121.45026555395133,
+          -13.685379875052064
+        ],
+        "w0_4": [
+          119.52361764099864,
+          -11.80407904330955
+        ],
+        "w0_7": [
+          120.0,
+          -14.0
+        ]
+      },
+      "edges": [
+        {
+          "start": "w0_1",
+          "end": "w0_10",
+          "event": "triangle"
+        },
+        {
+          "start": "w0_8",
+          "end": "w0_10",
+          "event": "triangle"
+        },
+        {
+          "start": "w0_1",
+          "end": "w0_9",
+          "event": "base"
+        },
+        {
+          "start": "w0_9",
+          "end": "w0_8",
+          "event": "base"
+        },
+        {
+          "start": "w0_10",
+          "end": "w0_9",
+          "event": "partition"
+        },
+        {
+          "start": "w0_0",
+          "end": "w0_6",
+          "event": "0/triangle"
+        },
+        {
+          "start": "w0_2",
+          "end": "w0_6",
+          "event": "0/triangle"
+        },
+        {
+          "start": "w0_0",
+          "end": "w0_11",
+          "event": "0/base"
+        },
+        {
+          "start": "w0_11",
+          "end": "w0_2",
+          "event": "0/base"
+        },
+        {
+          "start": "w0_6",
+          "end": "w0_11",
+          "event": "0/partition"
+        },
+        {
+          "start": "w0_3",
+          "end": "w0_4",
+          "event": "1/triangle"
+        },
+        {
+          "start": "w0_5",
+          "end": "w0_4",
+          "event": "1/triangle"
+        },
+        {
+          "start": "w0_3",
+          "end": "w0_7",
+          "event": "1/base"
+        },
+        {
+          "start": "w0_7",
+          "end": "w0_5",
+          "event": "1/base"
+        },
+        {
+          "start": "w0_4",
+          "end": "w0_7",
+          "event": "1/partition"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "left": "[\"segment\",\"w0_1\",\"w0_10\"]",
+        "right": "[\"segment\",\"w0_10\",\"w0_8\"]",
+        "relation": "equal",
+        "provenance": "given_isosceles"
+      },
+      {
+        "left": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+        "right": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+        "relation": "equal",
+        "provenance": "angle_bisection"
+      }
+    ]
+  },
+  "run": {
+    "first": {
+      "kind": "angular_pair",
+      "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+      "parts": [
+        "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+        "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+      ],
+      "center": "w0_10",
+      "toward": "w0_9",
+      "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+      "outer": [
+        "w0_1",
+        "w0_8"
+      ],
+      "straight": false,
+      "event": "partition"
+    },
+    "first_key": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+    "recalled": [
+      [
+        "SAS_shared_side",
+        1.0
+      ],
+      [
+        "SSA_shared_nonincluded_control",
+        0.85791015625
+      ],
+      [
+        "SAS",
+        0.6220703125
+      ],
+      [
+        "SSA_nonincluded_control",
+        0.554931640625
+      ]
+    ],
+    "candidate_count": 17,
+    "initial": {
+      "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+      "seed": 100,
+      "dimensions": 8192,
+      "frozen": false,
+      "groups": {
+        "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+          "kind": "angular_pair",
+          "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+          "parts": [
+            "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+            "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+          ],
+          "center": "w0_10",
+          "toward": "w0_9",
+          "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "outer": [
+            "w0_1",
+            "w0_8"
+          ],
+          "straight": false,
+          "event": "partition"
+        },
+        "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+          "kind": "blend",
+          "memory": "SAS_shared_side",
+          "binding": {
+            "left": {
+              "center": "w0_10",
+              "first": "w0_1",
+              "second": "w0_9"
+            },
+            "right": {
+              "center": "w0_10",
+              "first": "w0_8",
+              "second": "w0_9"
+            },
+            "left_site": "included",
+            "right_site": "included"
+          },
+          "observed_cue": {
+            "kind": "relational_blend",
+            "slots": {
+              "angles": {
+                "kind": "angle_space",
+                "slots": {
+                  "left_site": "included",
+                  "measure": "equal",
+                  "right_site": "included"
+                }
+              },
+              "identity": {
+                "kind": "identity_links",
+                "slots": {
+                  "left.side2=right.side2": "same_object"
+                }
+              },
+              "oppositions": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "segments": {
+                "kind": "segment_space",
+                "slots": {
+                  "first": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side1",
+                      "measure": "equal",
+                      "right_role": "side1"
+                    }
+                  },
+                  "second": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side2",
+                      "measure": "equal",
+                      "right_role": "side2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "opened_opposition": "closing",
+          "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+        }
+      },
+      "records": [
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "whole",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "included",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "included",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "opposite",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "divider",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "common",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "opposite",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "w0_10",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "origin",
+          "status": "observed",
+          "source": "partition"
+        }
+      ]
+    },
+    "results": {
+      "frozen": {
+        "moves": 2,
+        "initial_ties": 2,
+        "formed": [
+          {
+            "kind": "angular_pair",
+            "whole": "[\"angle\",\"w0_11\",\"w0_0\",\"w0_2\"]",
+            "parts": [
+              "[\"angle\",\"w0_11\",\"w0_0\",\"w0_6\"]",
+              "[\"angle\",\"w0_11\",\"w0_2\",\"w0_6\"]"
+            ],
+            "center": "w0_11",
+            "toward": "w0_6",
+            "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+            "outer": [
+              "w0_0",
+              "w0_2"
+            ],
+            "straight": true,
+            "event": "0/partition"
+          },
+          {
+            "kind": "angular_pair",
+            "whole": "[\"angle\",\"w0_6\",\"w0_0\",\"w0_2\"]",
+            "parts": [
+              "[\"angle\",\"w0_6\",\"w0_11\",\"w0_2\"]",
+              "[\"angle\",\"w0_6\",\"w0_0\",\"w0_11\"]"
+            ],
+            "center": "w0_6",
+            "toward": "w0_11",
+            "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+            "outer": [
+              "w0_2",
+              "w0_0"
+            ],
+            "straight": false,
+            "event": "0/partition"
+          }
+        ],
+        "bridge": null,
+        "steps": [
+          {
+            "move": {
+              "center": "w0_11",
+              "toward": "w0_6"
+            },
+            "score": 0.02294921875,
+            "formed": [
+              {
+                "kind": "angular_pair",
+                "whole": "[\"angle\",\"w0_11\",\"w0_0\",\"w0_2\"]",
+                "parts": [
+                  "[\"angle\",\"w0_11\",\"w0_0\",\"w0_6\"]",
+                  "[\"angle\",\"w0_11\",\"w0_2\",\"w0_6\"]"
+                ],
+                "center": "w0_11",
+                "toward": "w0_6",
+                "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+                "outer": [
+                  "w0_0",
+                  "w0_2"
+                ],
+                "straight": true,
+                "event": "0/partition"
+              }
+            ]
+          },
+          {
+            "move": {
+              "center": "w0_6",
+              "toward": "w0_11"
+            },
+            "score": 0.02294921875,
+            "formed": [
+              {
+                "kind": "angular_pair",
+                "whole": "[\"angle\",\"w0_6\",\"w0_0\",\"w0_2\"]",
+                "parts": [
+                  "[\"angle\",\"w0_6\",\"w0_11\",\"w0_2\"]",
+                  "[\"angle\",\"w0_6\",\"w0_0\",\"w0_11\"]"
+                ],
+                "center": "w0_6",
+                "toward": "w0_11",
+                "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+                "outer": [
+                  "w0_2",
+                  "w0_0"
+                ],
+                "straight": false,
+                "event": "0/partition"
+              }
+            ]
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": true,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            },
+            "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_11\",\"w0_0\",\"w0_2\"]",
+              "parts": [
+                "[\"angle\",\"w0_11\",\"w0_0\",\"w0_6\"]",
+                "[\"angle\",\"w0_11\",\"w0_2\",\"w0_6\"]"
+              ],
+              "center": "w0_11",
+              "toward": "w0_6",
+              "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+              "outer": [
+                "w0_0",
+                "w0_2"
+              ],
+              "straight": true,
+              "event": "0/partition"
+            },
+            "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_6\",\"w0_0\",\"w0_2\"]",
+              "parts": [
+                "[\"angle\",\"w0_6\",\"w0_11\",\"w0_2\"]",
+                "[\"angle\",\"w0_6\",\"w0_0\",\"w0_11\"]"
+              ],
+              "center": "w0_6",
+              "toward": "w0_11",
+              "arm": "[\"segment\",\"w0_11\",\"w0_6\"]",
+              "outer": [
+                "w0_2",
+                "w0_0"
+              ],
+              "straight": false,
+              "event": "0/partition"
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_11\",\"w0_0\",\"w0_2\"]",
+              "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+              "role": "whole",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_11\",\"w0_0\",\"w0_6\"]",
+              "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+              "role": "part",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_11\",\"w0_2\",\"w0_6\"]",
+              "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+              "role": "part",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_6\",\"w0_0\",\"w0_11\"]",
+              "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+              "role": "part",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_6\",\"w0_0\",\"w0_2\"]",
+              "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+              "role": "whole",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_6\",\"w0_11\",\"w0_2\"]",
+              "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+              "role": "part",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_11\",\"w0_6\"]",
+              "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+              "role": "divider",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_11\",\"w0_6\"]",
+              "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+              "role": "divider",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "w0_11",
+              "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+              "role": "origin",
+              "status": "observed",
+              "source": "0/partition"
+            },
+            {
+              "element": "w0_6",
+              "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+              "role": "origin",
+              "status": "observed",
+              "source": "0/partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_exploration": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "reverse_recall": [
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.013671875
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.009765625
+          },
+          {
+            "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+            "role": "origin",
+            "score": 0.005615234375
+          },
+          {
+            "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+            "role": "origin",
+            "score": 0.00537109375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.004150390625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.0029296875
+          },
+          {
+            "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+            "role": "part",
+            "score": 0.0029296875
+          },
+          {
+            "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+            "role": "divider",
+            "score": 0.00244140625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": 0.00146484375
+          },
+          {
+            "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+            "role": "part",
+            "score": 0.001220703125
+          },
+          {
+            "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+            "role": "whole",
+            "score": 0.00048828125
+          },
+          {
+            "group": "de2174309b4daf585a0e67734b50cefbfec76986d61250038c04d3208b0b138a",
+            "role": "whole",
+            "score": -0.000244140625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": -0.00830078125
+          },
+          {
+            "group": "4c52fdedf94a737cc6dccd14f0309c1b5bc8cb48c3caea11b14acd4ec374297d",
+            "role": "divider",
+            "score": -0.010498046875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": -0.015380859375
+          }
+        ]
+      },
+      "vector": {
+        "moves": 1,
+        "initial_ties": 1,
+        "formed": [
+          {
+            "kind": "angular_pair",
+            "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+            "parts": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "center": "w0_9",
+            "toward": "w0_10",
+            "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+            "outer": [
+              "w0_8",
+              "w0_1"
+            ],
+            "straight": false,
+            "event": "partition"
+          }
+        ],
+        "bridge": {
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "structure": {
+            "kind": "shared_partition",
+            "children": [
+              "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+            ],
+            "shared_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "link": "same_segment_opposite_origins",
+            "schema": {
+              "kind": "shared_partition",
+              "slots": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              }
+            },
+            "event": "partition",
+            "reopened_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+          },
+          "question": {
+            "relation": "equal",
+            "members": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "status": "question_not_fact",
+            "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "straight_context": false
+          }
+        },
+        "steps": [
+          {
+            "move": {
+              "center": "w0_9",
+              "toward": "w0_10"
+            },
+            "score": 0.381591796875,
+            "formed": [
+              {
+                "kind": "angular_pair",
+                "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+                "parts": [
+                  "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                  "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+                ],
+                "center": "w0_9",
+                "toward": "w0_10",
+                "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+                "outer": [
+                  "w0_8",
+                  "w0_1"
+                ],
+                "straight": false,
+                "event": "partition"
+              }
+            ]
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": false,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            },
+            "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "center": "w0_9",
+              "toward": "w0_10",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_8",
+                "w0_1"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042": {
+              "kind": "shared_partition",
+              "children": [
+                "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+                "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+              ],
+              "shared_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "link": "same_segment_opposite_origins",
+              "schema": {
+                "kind": "shared_partition",
+                "slots": {
+                  "divider": "ray",
+                  "member_a": "sector",
+                  "member_b": "sector",
+                  "whole": "angle"
+                }
+              },
+              "event": "partition",
+              "reopened_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+            },
+            "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a": {
+              "relation": "equal",
+              "members": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "status": "question_not_fact",
+              "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "straight_context": false
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "source_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "target_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "bridge",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "w0_9",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "after_exploration": "b599dc9b51beb9adf7def0b97c1890770c2aab86d1df0ad76e113afda2d645ed",
+        "reverse_recall": [
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": 0.306640625
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "bridge",
+            "score": 0.283203125
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.241943359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "divider",
+            "score": 0.222412109375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.014404296875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "source_whole",
+            "score": 0.010498046875
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.01025390625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "origin",
+            "score": 0.008544921875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": 0.008056640625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.007568359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "whole",
+            "score": 0.00732421875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "target_whole",
+            "score": 0.00537109375
+          },
+          {
+            "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+            "role": "member",
+            "score": 0.00244140625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": -0.002197265625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "part",
+            "score": -0.004638671875
+          }
+        ]
+      },
+      "shuffled": {
+        "moves": 2,
+        "initial_ties": 1,
+        "formed": [],
+        "bridge": null,
+        "steps": [
+          {
+            "move": {
+              "center": "w0_10",
+              "toward": "w0_8"
+            },
+            "score": 0.381591796875,
+            "formed": []
+          },
+          {
+            "move": {
+              "center": "w0_9",
+              "toward": "w0_1"
+            },
+            "score": 0.381591796875,
+            "formed": []
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": false,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "after_exploration": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "reverse_recall": [
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.381591796875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": 0.36181640625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.013916015625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": 0.005615234375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.004150390625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.00341796875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": -0.002197265625
+          }
+        ]
+      },
+      "symbolic": {
+        "moves": 1,
+        "initial_ties": 1,
+        "formed": [
+          {
+            "kind": "angular_pair",
+            "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+            "parts": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "center": "w0_9",
+            "toward": "w0_10",
+            "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+            "outer": [
+              "w0_8",
+              "w0_1"
+            ],
+            "straight": false,
+            "event": "partition"
+          }
+        ],
+        "bridge": {
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "structure": {
+            "kind": "shared_partition",
+            "children": [
+              "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+            ],
+            "shared_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "link": "same_segment_opposite_origins",
+            "schema": {
+              "kind": "shared_partition",
+              "slots": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              }
+            },
+            "event": "partition",
+            "reopened_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+          },
+          "question": {
+            "relation": "equal",
+            "members": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "status": "question_not_fact",
+            "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "straight_context": false
+          }
+        },
+        "steps": [
+          {
+            "move": {
+              "center": "w0_9",
+              "toward": "w0_10"
+            },
+            "score": 1.0,
+            "formed": [
+              {
+                "kind": "angular_pair",
+                "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+                "parts": [
+                  "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                  "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+                ],
+                "center": "w0_9",
+                "toward": "w0_10",
+                "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+                "outer": [
+                  "w0_8",
+                  "w0_1"
+                ],
+                "straight": false,
+                "event": "partition"
+              }
+            ]
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": false,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            },
+            "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "center": "w0_9",
+              "toward": "w0_10",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_8",
+                "w0_1"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042": {
+              "kind": "shared_partition",
+              "children": [
+                "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+                "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+              ],
+              "shared_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "link": "same_segment_opposite_origins",
+              "schema": {
+                "kind": "shared_partition",
+                "slots": {
+                  "divider": "ray",
+                  "member_a": "sector",
+                  "member_b": "sector",
+                  "whole": "angle"
+                }
+              },
+              "event": "partition",
+              "reopened_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+            },
+            "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a": {
+              "relation": "equal",
+              "members": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "status": "question_not_fact",
+              "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "straight_context": false
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "source_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "target_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "bridge",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "w0_9",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "after_exploration": "b599dc9b51beb9adf7def0b97c1890770c2aab86d1df0ad76e113afda2d645ed",
+        "reverse_recall": [
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": 0.306640625
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "bridge",
+            "score": 0.283203125
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.241943359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "divider",
+            "score": 0.222412109375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.014404296875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "source_whole",
+            "score": 0.010498046875
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.01025390625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "origin",
+            "score": 0.008544921875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": 0.008056640625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.007568359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "whole",
+            "score": 0.00732421875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "target_whole",
+            "score": 0.00537109375
+          },
+          {
+            "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+            "role": "member",
+            "score": 0.00244140625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": -0.002197265625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "part",
+            "score": -0.004638671875
+          }
+        ]
+      },
+      "direct": {
+        "moves": 1,
+        "initial_ties": 1,
+        "formed": [
+          {
+            "kind": "angular_pair",
+            "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+            "parts": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "center": "w0_9",
+            "toward": "w0_10",
+            "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+            "outer": [
+              "w0_8",
+              "w0_1"
+            ],
+            "straight": false,
+            "event": "partition"
+          }
+        ],
+        "bridge": {
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "structure": {
+            "kind": "shared_partition",
+            "children": [
+              "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+            ],
+            "shared_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "link": "same_segment_opposite_origins",
+            "schema": {
+              "kind": "shared_partition",
+              "slots": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              }
+            },
+            "event": "partition",
+            "reopened_roles": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            },
+            "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+          },
+          "question": {
+            "relation": "equal",
+            "members": [
+              "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+            ],
+            "status": "question_not_fact",
+            "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "straight_context": false
+          }
+        },
+        "steps": [
+          {
+            "move": {
+              "center": "w0_9",
+              "toward": "w0_10"
+            },
+            "score": 1.0,
+            "formed": [
+              {
+                "kind": "angular_pair",
+                "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+                "parts": [
+                  "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                  "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+                ],
+                "center": "w0_9",
+                "toward": "w0_10",
+                "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+                "outer": [
+                  "w0_8",
+                  "w0_1"
+                ],
+                "straight": false,
+                "event": "partition"
+              }
+            ]
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": false,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            },
+            "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "center": "w0_9",
+              "toward": "w0_10",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_8",
+                "w0_1"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042": {
+              "kind": "shared_partition",
+              "children": [
+                "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+                "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+              ],
+              "shared_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "link": "same_segment_opposite_origins",
+              "schema": {
+                "kind": "shared_partition",
+                "slots": {
+                  "divider": "ray",
+                  "member_a": "sector",
+                  "member_b": "sector",
+                  "whole": "angle"
+                }
+              },
+              "event": "partition",
+              "reopened_roles": {
+                "divider": "ray",
+                "member_a": "sector",
+                "member_b": "sector",
+                "whole": "angle"
+              },
+              "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+            },
+            "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a": {
+              "relation": "equal",
+              "members": [
+                "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+                "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+              ],
+              "status": "question_not_fact",
+              "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "straight_context": false
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "source_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "target_whole",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+              "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+              "role": "member",
+              "status": "hypothesis",
+              "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+              "role": "bridge",
+              "status": "observed",
+              "source": "role_intersection"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "w0_9",
+              "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "after_exploration": "b599dc9b51beb9adf7def0b97c1890770c2aab86d1df0ad76e113afda2d645ed",
+        "reverse_recall": [
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": 0.306640625
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "bridge",
+            "score": 0.283203125
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.241943359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "divider",
+            "score": 0.222412109375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.014404296875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "source_whole",
+            "score": 0.010498046875
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.01025390625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "origin",
+            "score": 0.008544921875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": 0.008056640625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.007568359375
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "whole",
+            "score": 0.00732421875
+          },
+          {
+            "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+            "role": "target_whole",
+            "score": 0.00537109375
+          },
+          {
+            "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+            "role": "member",
+            "score": 0.00244140625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": -0.002197265625
+          },
+          {
+            "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+            "role": "part",
+            "score": -0.004638671875
+          }
+        ]
+      },
+      "random": {
+        "moves": 2,
+        "initial_ties": 17,
+        "formed": [],
+        "bridge": null,
+        "steps": [
+          {
+            "move": {
+              "center": "w0_11",
+              "toward": "w0_0"
+            },
+            "score": 0.0,
+            "formed": []
+          },
+          {
+            "move": {
+              "center": "w0_4",
+              "toward": "w0_5"
+            },
+            "score": 0.0,
+            "formed": []
+          }
+        ],
+        "snapshot": {
+          "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+          "seed": 100,
+          "dimensions": 8192,
+          "frozen": false,
+          "groups": {
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+              "kind": "angular_pair",
+              "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "parts": [
+                "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+                "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+              ],
+              "center": "w0_10",
+              "toward": "w0_9",
+              "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "outer": [
+                "w0_1",
+                "w0_8"
+              ],
+              "straight": false,
+              "event": "partition"
+            },
+            "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+              "kind": "blend",
+              "memory": "SAS_shared_side",
+              "binding": {
+                "left": {
+                  "center": "w0_10",
+                  "first": "w0_1",
+                  "second": "w0_9"
+                },
+                "right": {
+                  "center": "w0_10",
+                  "first": "w0_8",
+                  "second": "w0_9"
+                },
+                "left_site": "included",
+                "right_site": "included"
+              },
+              "observed_cue": {
+                "kind": "relational_blend",
+                "slots": {
+                  "angles": {
+                    "kind": "angle_space",
+                    "slots": {
+                      "left_site": "included",
+                      "measure": "equal",
+                      "right_site": "included"
+                    }
+                  },
+                  "identity": {
+                    "kind": "identity_links",
+                    "slots": {
+                      "left.side2=right.side2": "same_object"
+                    }
+                  },
+                  "oppositions": {
+                    "kind": "opposition_space",
+                    "slots": {
+                      "first_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "first_tip",
+                          "side": "side2"
+                        }
+                      },
+                      "included": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "included",
+                          "side": "closing"
+                        }
+                      },
+                      "second_tip": {
+                        "kind": "angle_side",
+                        "slots": {
+                          "angle": "second_tip",
+                          "side": "side1"
+                        }
+                      }
+                    }
+                  },
+                  "segments": {
+                    "kind": "segment_space",
+                    "slots": {
+                      "first": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side1",
+                          "measure": "equal",
+                          "right_role": "side1"
+                        }
+                      },
+                      "second": {
+                        "kind": "segment_correspondence",
+                        "slots": {
+                          "left_role": "side2",
+                          "measure": "equal",
+                          "right_role": "side2"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "opened_opposition": "closing",
+              "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+            }
+          },
+          "records": [
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "whole",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "part",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "included",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "divider",
+              "status": "observed",
+              "source": "partition"
+            },
+            {
+              "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "common",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+              "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+              "role": "opposite",
+              "status": "hypothesis",
+              "source": "vector_recall"
+            },
+            {
+              "element": "w0_10",
+              "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+              "role": "origin",
+              "status": "observed",
+              "source": "partition"
+            }
+          ]
+        },
+        "identity": "08d7ad10da0a89a71d74db894592c949900178b782b3149e97e9568b82415636",
+        "after_first": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "after_exploration": "4bbe1e497a881930d6b54b7ac5256556204f80e6a8137487096ee75799dde541",
+        "reverse_recall": [
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "divider",
+            "score": 0.381591796875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "common",
+            "score": 0.36181640625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "origin",
+            "score": 0.013916015625
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "included",
+            "score": 0.005615234375
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "part",
+            "score": 0.004150390625
+          },
+          {
+            "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "role": "whole",
+            "score": 0.00341796875
+          },
+          {
+            "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+            "role": "opposite",
+            "score": -0.002197265625
+          }
+        ]
+      }
+    },
+    "after_check": {
+      "context": "07e8f6a5fa03da3871b8c313372d78f7ec4fa7f333e0794a8ce51daaa16da6af",
+      "seed": 100,
+      "dimensions": 8192,
+      "frozen": false,
+      "groups": {
+        "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5": {
+          "kind": "angular_pair",
+          "whole": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+          "parts": [
+            "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+            "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]"
+          ],
+          "center": "w0_10",
+          "toward": "w0_9",
+          "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "outer": [
+            "w0_1",
+            "w0_8"
+          ],
+          "straight": false,
+          "event": "partition"
+        },
+        "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042": {
+          "kind": "shared_partition",
+          "children": [
+            "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+            "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2"
+          ],
+          "shared_roles": {
+            "divider": "ray",
+            "member_a": "sector",
+            "member_b": "sector",
+            "whole": "angle"
+          },
+          "link": "same_segment_opposite_origins",
+          "schema": {
+            "kind": "shared_partition",
+            "slots": {
+              "divider": "ray",
+              "member_a": "sector",
+              "member_b": "sector",
+              "whole": "angle"
+            }
+          },
+          "event": "partition",
+          "reopened_roles": {
+            "divider": "ray",
+            "member_a": "sector",
+            "member_b": "sector",
+            "whole": "angle"
+          },
+          "schema_vector": "3adf98e0a58f99e670cd4ab6ad4749f1bd2146215cf4207b4a112df679fe6432adf13553d2c0c081b24ef4d5b16982b6c0c3e5376fbaa8e0d3fbfd074b694be6a5b8920089d20c5aa581f06f40501404c9f61eb7a2e88863a0e084a656d72b94e890da90030610ee17efaae09965c666cb89ee6d1cd658c9b2ef70b4ffa33370a16bc6847a306c65aa142e01c373aa023909107039afa88b62e05521ee4f36dfb637e0f6967168deb098a2ef165890838eff5d628ff789558e754b61e50456f09f0195a8d47ea82488672d236dcd191a29c85bdcc951c08075638cf0742f9804ec95c2434a2f4a93e1c6bb894fe3beb9e62d462e2bbfbf5bdc5123c214f2df9a3200358fbc1d8c52e66d5721ed37263493fc7fde9f8dc99a10561bf0cfdb5e6b604fd2509360cc169625e46705aa79ede549cdc5be4fd036283652abbab6e5338747ccc4e207e3aa2286a84d20503e84e31891b20a52b5ba540b93f9383eb1c63335a842caf71f489c737e293c1c82a6e621c1ac5cfd3419f719f2e6d355183a2a9ccbaa730ddb476a54074e7effcd92d3390a33d557fab463a1874dbd10f739c036a2de6407c37ae24d8c631e0c46ea7de7fd140794ddc6d7073e843c533aab74925a560bc2297ec0afe819f42c9f06f14e885cd983941c9007b03c14342fb4da4d40b0bf4097bc0b08284a398e7abbea90a226cb1bedc92dafa2f4df18a389cb9ff115ee36a135b80b30fd97028015c4d6b2e96f74c36983ddef6f7f12501aac7ea09ca47c246a166d43bdf85130fff8775e3ca28b345a5c50cdc3d56eab6f801b8ed84b83ccc6d9db3e8a0febbc7228b3dd96181429a520a1dcfd6d57d288fc5c49f89685880f25412c38480151c12a914218e02f265360c18e1463b9928d994ebf432df40b4b3a89f23934bd904e9c256fff45f90199e4c21cf932517935640514b4af1504417da8f8eefba826066da9552317d27b483e765fd1d336d9c60f96e0426bcec8b2a2a6addaba8dae4e02f3a8f9877ed096783e0883bde1ed59030ed9d5d011b251739fd20204d42d1c957ab3be4d21fd38ac1357bbba2b580c26879da5b13431a80bd227b7866cc4df136e78f9c32d266cfa70376f51a7273b87c73b86b3ae7ba393070741a1c907069d39fec4f216c8b279c48c6984af95644b0a59b42e7564fc27059c5ad69c39bbdf31a76edc3a053c7b9cca103caa2bcd21597e4f88c6ce7410c6a61ee1cf334db365187052be563094a8f7aef39eea314e0b8e233ba5d8a25e68e199b450ebc8ce291931ecbbff5ccc55e493802562b2d65aa5bac8fd72b0dc7d6422664d47e3d0434ad29373d7b93ba614c959bb6d7264d7f51c860b3474bf7a6bd953f90f1a89348d2dd401abc4961385cc145701dd80e567252c38109009ce14c731d54f8190f7171d312388052a9a4a102554bbdf"
+        },
+        "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac": {
+          "kind": "blend",
+          "memory": "SAS_shared_side",
+          "binding": {
+            "left": {
+              "center": "w0_10",
+              "first": "w0_1",
+              "second": "w0_9"
+            },
+            "right": {
+              "center": "w0_10",
+              "first": "w0_8",
+              "second": "w0_9"
+            },
+            "left_site": "included",
+            "right_site": "included"
+          },
+          "observed_cue": {
+            "kind": "relational_blend",
+            "slots": {
+              "angles": {
+                "kind": "angle_space",
+                "slots": {
+                  "left_site": "included",
+                  "measure": "equal",
+                  "right_site": "included"
+                }
+              },
+              "identity": {
+                "kind": "identity_links",
+                "slots": {
+                  "left.side2=right.side2": "same_object"
+                }
+              },
+              "oppositions": {
+                "kind": "opposition_space",
+                "slots": {
+                  "first_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "first_tip",
+                      "side": "side2"
+                    }
+                  },
+                  "included": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "included",
+                      "side": "closing"
+                    }
+                  },
+                  "second_tip": {
+                    "kind": "angle_side",
+                    "slots": {
+                      "angle": "second_tip",
+                      "side": "side1"
+                    }
+                  }
+                }
+              },
+              "segments": {
+                "kind": "segment_space",
+                "slots": {
+                  "first": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side1",
+                      "measure": "equal",
+                      "right_role": "side1"
+                    }
+                  },
+                  "second": {
+                    "kind": "segment_correspondence",
+                    "slots": {
+                      "left_role": "side2",
+                      "measure": "equal",
+                      "right_role": "side2"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "opened_opposition": "closing",
+          "parent": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5"
+        },
+        "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2": {
+          "kind": "angular_pair",
+          "whole": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+          "parts": [
+            "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+            "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+          ],
+          "center": "w0_9",
+          "toward": "w0_10",
+          "arm": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "outer": [
+            "w0_8",
+            "w0_1"
+          ],
+          "straight": false,
+          "event": "partition"
+        },
+        "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a": {
+          "relation": "equal",
+          "members": [
+            "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+            "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]"
+          ],
+          "status": "question_not_fact",
+          "via": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "straight_context": false
+        }
+      },
+      "records": [
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "whole",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_8\"]",
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "role": "source_whole",
+          "status": "observed",
+          "source": "role_intersection"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_1\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "included",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_10\",\"w0_8\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "included",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+          "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_10\"]",
+          "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+          "role": "member",
+          "status": "hypothesis",
+          "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+          "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+          "role": "whole",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_1\",\"w0_8\"]",
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "role": "target_whole",
+          "status": "observed",
+          "source": "role_intersection"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+          "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+          "role": "part",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"angle\",\"w0_9\",\"w0_10\",\"w0_8\"]",
+          "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+          "role": "member",
+          "status": "hypothesis",
+          "source": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042"
+        },
+        {
+          "element": "[\"segment\",\"w0_1\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "opposite",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+          "role": "divider",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "divider",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "common",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "[\"segment\",\"w0_10\",\"w0_9\"]",
+          "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+          "role": "bridge",
+          "status": "observed",
+          "source": "role_intersection"
+        },
+        {
+          "element": "[\"segment\",\"w0_8\",\"w0_9\"]",
+          "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+          "role": "opposite",
+          "status": "hypothesis",
+          "source": "vector_recall"
+        },
+        {
+          "element": "w0_10",
+          "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+          "role": "origin",
+          "status": "observed",
+          "source": "partition"
+        },
+        {
+          "element": "w0_9",
+          "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+          "role": "origin",
+          "status": "observed",
+          "source": "partition"
+        }
+      ]
+    },
+    "checked_witness": null,
+    "vector_after_check": "b599dc9b51beb9adf7def0b97c1890770c2aab86d1df0ad76e113afda2d645ed",
+    "reverse_after_check": [
+      {
+        "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+        "role": "common",
+        "score": 0.306640625
+      },
+      {
+        "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+        "role": "bridge",
+        "score": 0.283203125
+      },
+      {
+        "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+        "role": "divider",
+        "score": 0.241943359375
+      },
+      {
+        "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+        "role": "divider",
+        "score": 0.222412109375
+      },
+      {
+        "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+        "role": "origin",
+        "score": 0.014404296875
+      },
+      {
+        "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+        "role": "source_whole",
+        "score": 0.010498046875
+      },
+      {
+        "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+        "role": "whole",
+        "score": 0.01025390625
+      },
+      {
+        "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+        "role": "origin",
+        "score": 0.008544921875
+      },
+      {
+        "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+        "role": "opposite",
+        "score": 0.008056640625
+      },
+      {
+        "group": "674aae897b0e29377bd108b0b88c269c17831f331f124c5bdc052bff6269cfd5",
+        "role": "part",
+        "score": 0.007568359375
+      },
+      {
+        "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+        "role": "whole",
+        "score": 0.00732421875
+      },
+      {
+        "group": "97907b4f606158027565b4a0fe6e7983825830e3ec910eb005ef4a7651d35042",
+        "role": "target_whole",
+        "score": 0.00537109375
+      },
+      {
+        "group": "4b912138f552013b546e67f843848890ee2e6cb2cdb30ba0f6379d0f1c6ac47a",
+        "role": "member",
+        "score": 0.00244140625
+      },
+      {
+        "group": "977152b0058099093b7e2d44688152f65ccc6d3f56c54c8976b3ae61cc885dac",
+        "role": "included",
+        "score": -0.002197265625
+      },
+      {
+        "group": "23794b153fb06cbd02693b1055df65294e34501a7d31b0cb11cfc3fc55c1ebe2",
+        "role": "part",
+        "score": -0.004638671875
+      }
+    ]
+  }
+}
