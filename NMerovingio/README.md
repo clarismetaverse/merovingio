@@ -69,6 +69,11 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.8 — soglie attentive e richiamo senza obiettivo
+
+- [Protocollo](experiments/attention_thresholds/README.md) per misurare quanti indizi bastano ad attivare cinque gruppi dopo sette episodi del libro I.
+- [Risultati](experiments/attention_thresholds/results/REPORT.md) e [vista interattiva da scaricare](experiments/attention_thresholds/results/explore.html) confrontano vettori e corrispondenza simbolica sulle stesse 512 combinazioni.
+
 ### Panoptikon v0.7 — formazione e memoria dei Generic Spaces
 
 - [Esperimento e protocollo](experiments/generative_memory/README.md) per formare un nuovo gruppo durante l'esplorazione, aggiornare i vettori degli elementi e consolidare i ruoli verificati.

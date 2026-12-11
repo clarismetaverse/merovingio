@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panoptikon · Soglie attentive</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e37;--soft:#516368;--paper:#f7f6f1;--teal:#086d61;--rust:#a8491e;--line:#d3dcd9}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:38px auto}
+h1{font:500 clamp(31px,5vw,50px)/1.12 Georgia,serif;margin:12px 0}
+h2{font-size:17px;margin:0 0 12px}
+small,.muted{color:var(--soft);font-size:14px}
+.kicker{font-size:12px;letter-spacing:2px;font-weight:720;color:var(--teal)}
+p{max-width:79ch;margin:7px 0 21px}
+.tabs,.toolbar,.legend{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;border:1px solid #becbc7;padding:8px 13px;border-radius:8px;background:#fff;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:hover,select:hover{border-color:var(--teal)}
+:focus-visible{outline:3px solid #de974b;outline-offset:3px}
+.layout{display:grid;grid-template-columns: minmax(295px,36%) 1fr;gap:22px;margin-top:22px}
+section{padding:22px;border:1px solid var(--line);border-radius:16px;background:#fff}
+.figure{display:block;width:100%;height:190px;margin:3px auto 10px}
+.figure text{fill:var(--ink);font:italic 18px Georgia,serif}
+.figure path{stroke:var(--teal);stroke-width:2.5;fill:none;stroke-linecap:round}
+.figure path.off{stroke:#dbe0de;stroke-dasharray:4 6}
+label{cursor:pointer;display:flex;align-items:center;gap:8px;margin:5px 0;font-size:15px}
+input{width:17px;height:17px;accent-color:var(--teal)}
+.toolbar{margin-top:13px}
+.toolbar button{font-size:14px;padding:5px 10px}
+.legend{font-size:14px;gap:16px;margin-bottom:12px}
+.teal{color:var(--teal)}.rust{color:var(--rust)}
+.legend b:before{content:' ';display:inline-block;width:10px;height:10px;background:currentColor;margin-right:6px;border-radius:10px}
+.legend .rust:before{border-radius:1px}
+.result{padding:12px 0 16px;border-top:1px solid var(--line)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.status{font-size:12px;color:var(--soft);text-align:right}
+.row{display:grid;grid-template-columns:1fr 56px;gap:6px;align-items:center;line-height:1.4;font-variant-numeric:tabular-nums;font-size:14px;text-align:right}
+.track{height:9px;background:#f0f2f1;position:relative;border-radius:3px}
+.track:after{content:'';position:absolute;left:70%;top:-4px;bottom:-4px;border-left:1.5px dashed var(--ink)}
+.fill{display:block;height:100%;background:currentColor;border-radius:3px;transition:width .18s ease-out}
+.notes{margin-top:20px;border-top:1px solid var(--line);padding-top:14px}
+.notes p{margin:4px 0 9px}
+@media(max-width:750px){.layout{grid-template-columns:1fr;gap:14px}main{margin:20px auto}section{padding:16px}.tabs button{flex-grow:1}.figure{height:160px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+<main>
+<div class="kicker">MEROVINGIO &nbsp; / &nbsp; PANOPTIKON 0.8</div>
+<h1>Come cambia lo sguardo sulla figura</h1>
+<p>Seleziona una tappa e gli indizi visibili al modello. Le due memorie ricevono gli stessi dati e nessun obiettivo. Un gruppo si attiva quando il suo punteggio raggiunge 0,70.</p>
+<div id="stages" class="tabs" role="group" aria-label="Esperienze acquisite"></div>
+<div class="layout">
+<section>
+<h2>Indizi disponibili</h2>
+<select id="scene" aria-label="Figura di prova"><option value="bisector_complete">Isoscele con bisettrice</option><option value="scalene_bisector">Scaleno con bisettrice</option><option value="kite">Deltoide</option></select>
+<svg viewBox="0 0 320 210" class="figure" role="img" aria-label="Schema della costruzione, con gli indizi evidenziati">
+<path id="edges"/><path id="base"/><path id="line"/><path id="topArcs"/><path id="bottomArcs"/><path id="ticks"/>
+<text x="35" y="157">A</text><text x="270" y="157">B</text><text id="ct" y="18">C</text><text id="dt">D</text>
+</svg>
+<div id="checks"></div>
+<div class="toolbar"><button id="empty">Nessuno</button><button id="steps">Quattro indizi</button><button id="example">Cinque indizi</button><button id="all">Tutti</button></div>
+</section>
+<section>
+<h2 id="summary" aria-live="polite"></h2>
+<div class="legend"><b class="teal">Vettori</b><b class="rust">Simbolico</b><span>┆ Soglia 0,70</span></div>
+<div id="rows"></div>
+<small id="meta"></small>
+</section>
+</div>
+<div class="notes muted">
+<p>Prova «Quattro indizi» sull’isoscele e scorri le tappe. Aggiungi i settori adiacenti in D con «Cinque indizi» e torna all’inizio. La domanda sulla perpendicolarità può aprirsi già prima delle lezioni. Sono due esempi illustrativi scelti tra le 512 combinazioni.</p>
+<p>La figura è schematica. Il modello riceve solo i descrittori selezionati. Un indizio può restare disponibile anche se hai nascosto i segmenti che permetterebbero di ricavarlo.</p>
+<p>L’attivazione indica quale domanda viene richiamata. Nello scaleno la bisettrice può evocare la perpendicolarità anche se la risposta è negativa.</p>
+</div>
+</main>
+<script>
+const data=__RESULTS__;
+const by=id=>document.getElementById(id);
+const sample=Object.fromEntries(Object.entries(data.samples).map(([k,v])=>[k,Uint8Array.from(atob(v),c=>c.charCodeAt(0))]));
+let stage=4, mask=1+4+32+64+128;
+const features=['Lati AC e BC','Segmenti AD e DB','Segmento CD','Due triangoli chiusi','Settori adiacenti in C','Settori adiacenti in D','A, D e B allineati','AC = BC','Angoli in C uguali'];
+const has=i=>Boolean(mask & (1<<i));
+const buttons=data.stages.map((s,i)=>{const b=document.createElement('button');b.textContent=i?'Dopo '+s:'Prima delle lezioni';b.onclick=()=>{stage=i;render()};by('stages').append(b);return b});
+const checks=features.map((name,i)=>{const label=document.createElement('label'),x=document.createElement('input'),s=document.createElement('span');x.type='checkbox';x.onchange=()=>{mask^=1<<i;render()};label.append(x,s);by('checks').append(label);return {x,s}});
+const results=data.labels.map(name=>{
+const item=document.createElement('div');item.className='result';
+item.innerHTML='<div class="head"><strong></strong><span class="status"></span></div>'+['teal','rust'].map(c=>'<div class="row '+c+'"><div class="track"><span class="fill"></span></div><b></b></div>').join('');
+item.querySelector('strong').textContent=name;by('rows').append(item);return item});
+function read(method,scene,i){
+ const bytes=sample[method+'_'+scene], k=2*((stage*512+mask)*5+i);
+ const raw=bytes[k]+256*bytes[k+1];return {score:(raw&16383)/10000,active:raw>=16384}
+}
+function diagram(scene){
+ const c=scene==='scalene_bisector'?209:160,y=scene==='kite'?188:144;
+ const ac=Math.hypot(c-52,116),bc=Math.hypot(c-268,116),d=52+216*ac/(ac+bc);
+ const draw=(id,path,on)=>{by(id).setAttribute('d',path);by(id).classList.toggle('off',!on)};
+ draw('edges','M52 144 L'+c+' 28 L268 144',has(0));draw('base','M52 144 L'+d+' '+y+' L268 144',has(1));
+ draw('line','M'+c+' 28 L'+d+' '+y,has(2));
+ const arc=(x,y,a,b,r)=>{const u=Math.atan2(a[1]-y,a[0]-x),v=Math.atan2(b[1]-y,b[0]-x);
+ return 'M'+(x+r*Math.cos(u))+' '+(y+r*Math.sin(u))+' A'+r+' '+r+' 0 0 0 '+(x+r*Math.cos(v))+' '+(y+r*Math.sin(v))};
+ draw('topArcs',arc(c,28,[52,144],[268,144],27),has(4));
+ draw('bottomArcs',arc(d,y,[268,144],[52,144],24),has(5));
+ draw('ticks','M101 81 l10 10 M209 91 l10 -10',scene!=='scalene_bisector' && has(7));
+ by('ticks').style.display=scene!=='scalene_bisector' && has(7)?'block':'none';
+ by('ct').setAttribute('x',c-6);by('dt').setAttribute('x',d-6);by('dt').setAttribute('y',y+19)
+}
+function render(){
+ const scene=by('scene').value;diagram(scene);
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(stage===i)));
+ checks.forEach(({x,s},i)=>{x.checked=has(i);s.textContent=i===7&&scene==='scalene_bisector'?'AC ≠ BC':i===6&&scene==='kite'?'A, D e B non allineati':features[i]});
+ let counts=[0,0];
+ results.forEach((item,i)=>{
+ const values=['vector','symbolic'].map(method=>read(method,scene,i));
+ item.querySelectorAll('.row').forEach((row,j)=>{const v=values[j];counts[j]+=Number(v.active);row.querySelector('.fill').style.width=(v.score*100)+'%';row.querySelector('b').textContent=v.score.toFixed(3).replace('.',',');row.setAttribute('aria-label',(j?'Simbolico ':'Vettori ')+v.score)});
+ item.querySelector('.status').textContent=['Inattivo','Solo vettori','Solo simbolico','Attivo in entrambi'][Number(values[0].active)+2*Number(values[1].active)]
+ });
+ const n=checks.filter(q=>q.x.checked).length;
+ by('summary').textContent=n+(n===1?' indizio':' indizi')+' su 9 · Gruppi attivi '+counts[0]+' / '+counts[1];
+ by('meta').textContent='Vettori a '+data.dimensions.toLocaleString('it-IT')+' dimensioni, seed 0. Riferimento simbolico deterministico. I punteggi di attivazione non sono probabilità calibrate.'
+}
+by('scene').onchange=render;by('empty').onclick=()=>{mask=0;render()};by('all').onclick=()=>{mask=511;render()};by('example').onclick=()=>{mask=229;render()};by('steps').onclick=()=>{mask=197;render()};render()
+</script>
+</html>

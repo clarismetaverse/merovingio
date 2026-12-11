@@ -1,0 +1,2438 @@
+{
+  "symbolic": [
+    {
+      "stage": "inizio",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {},
+        "links": {},
+        "seen": []
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 0.6666666666666666
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.6000000000000001,
+            "opposition": 0.6666666666666666,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          }
+        ],
+        "questions": []
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.2,
+          "opposition": 0.3333333333333333,
+          "apex_partition": 0.3333333333333333,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.2,
+            "opposition": 0.3333333333333333,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.2,
+            "opposition": 0.3333333333333333,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.2,
+            "opposition": 0.3333333333333333,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.2,
+            "opposition": 0.3333333333333333,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.2,
+            "opposition": 0.3333333333333333,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.4",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1
+          },
+          "opposition": {
+            "SAS": 1
+          }
+        },
+        "seen": [
+          "I.4"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.5,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.75,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.77875,
+            "opposition": 0.81125,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.78518125,
+            "opposition": 0.818140625,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.785904765625,
+            "opposition": 0.8187033593749999,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7859638527343751,
+            "opposition": 0.8187666669921875,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 0.6666666666666666
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.5,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.75,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.77875,
+            "opposition": 0.81125,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.78518125,
+            "opposition": 0.818140625,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.785904765625,
+            "opposition": 0.8187033593749999,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.7859638527343751,
+            "opposition": 0.8187666669921875,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.2,
+          "opposition": 0.3333333333333333,
+          "apex_partition": 0.3333333333333333,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.25,
+          "opposition": 0.25,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.30000000000000004,
+            "opposition": 0.41666666666666663,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.40208333333333335,
+            "opposition": 0.47791666666666666,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.41708958333333335,
+            "opposition": 0.4987586805555555,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.42219587673611114,
+            "opposition": 0.5018224565972222,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.4229465018663195,
+            "opposition": 0.5028649915002893,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.5–6",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1
+          },
+          "opposition": {
+            "SAS": 1
+          }
+        },
+        "seen": [
+          "I.4",
+          "I.5",
+          "I.6"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.5,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.75,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.77875,
+            "opposition": 0.81125,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.78518125,
+            "opposition": 0.818140625,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.785904765625,
+            "opposition": 0.8187033593749999,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7859638527343751,
+            "opposition": 0.8187666669921875,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 0.6666666666666666
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.5,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.75,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.77875,
+            "opposition": 0.81125,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.78518125,
+            "opposition": 0.818140625,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.785904765625,
+            "opposition": 0.8187033593749999,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.7859638527343751,
+            "opposition": 0.8187666669921875,
+            "apex_partition": 0.6666666666666666,
+            "base_partition": 0.6666666666666666,
+            "perpendicular": 0.6666666666666666
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.2,
+          "opposition": 0.3333333333333333,
+          "apex_partition": 0.3333333333333333,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.25,
+          "opposition": 0.6388888888888888,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.30000000000000004,
+            "opposition": 0.5462962962962963,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.4338425925925926,
+            "opposition": 0.5939351851851852,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.4455141203703704,
+            "opposition": 0.615188893175583,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.4507212788280178,
+            "opposition": 0.6170422885588134,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.45117536069690933,
+            "opposition": 0.6178691660361157,
+            "apex_partition": 0.3333333333333333,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.9–10",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ]
+          ],
+          "apex_partition": [
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "base_partition": [
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1,
+            "apex_partition": 1,
+            "base_partition": 1
+          },
+          "opposition": {
+            "SAS": 1,
+            "apex_partition": 1
+          },
+          "apex_partition": {
+            "opposition": 1,
+            "SAS": 1,
+            "base_partition": 1
+          },
+          "base_partition": {
+            "SAS": 1,
+            "apex_partition": 1
+          }
+        },
+        "seen": [
+          "I.10",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.9"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.525,
+          "apex_partition": 0.55,
+          "base_partition": 0.5,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.7541666666666667,
+            "apex_partition": 0.7583333333333333,
+            "base_partition": 0.75,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7791875,
+            "opposition": 0.8169053819444444,
+            "apex_partition": 0.8204785879629629,
+            "base_partition": 0.8138020833333334,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.785791511863426,
+            "opposition": 0.8229856348259066,
+            "apex_partition": 0.826278983048804,
+            "base_partition": 0.8199853913483797,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7864237503228082,
+            "opposition": 0.8235192827498699,
+            "apex_partition": 0.8268109437807855,
+            "base_partition": 0.8205280841524101,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7864800408739073,
+            "opposition": 0.8235693675692484,
+            "apex_partition": 0.8268591162217629,
+            "base_partition": 0.8205790178670322,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 0.6666666666666666
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.525,
+          "apex_partition": 0.55,
+          "base_partition": 0.5,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.7541666666666667,
+            "apex_partition": 0.7583333333333333,
+            "base_partition": 0.75,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.7791875,
+            "opposition": 0.8169053819444444,
+            "apex_partition": 0.8204785879629629,
+            "base_partition": 0.8138020833333334,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.785791511863426,
+            "opposition": 0.8229856348259066,
+            "apex_partition": 0.826278983048804,
+            "base_partition": 0.8199853913483797,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.7864237503228082,
+            "opposition": 0.8235192827498699,
+            "apex_partition": 0.8268109437807855,
+            "base_partition": 0.8205280841524101,
+            "perpendicular": 0.6666666666666666
+          },
+          {
+            "SAS": 0.7864800408739073,
+            "opposition": 0.8235693675692484,
+            "apex_partition": 0.8268591162217629,
+            "base_partition": 0.8205790178670322,
+            "perpendicular": 0.6666666666666666
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.2,
+          "opposition": 0.3333333333333333,
+          "apex_partition": 0.3333333333333333,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.20833333333333331,
+          "opposition": 0.5291666666666667,
+          "apex_partition": 0.18333333333333335,
+          "base_partition": 0.16666666666666666,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.2833333333333333,
+            "opposition": 0.5097222222222222,
+            "apex_partition": 0.39444444444444443,
+            "base_partition": 0.08333333333333333,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.36589930555555555,
+            "opposition": 0.5678746141975308,
+            "apex_partition": 0.4563596965020576,
+            "base_partition": 0.1920601851851852,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.385029067572588,
+            "opposition": 0.5802709025723737,
+            "apex_partition": 0.4739825390803612,
+            "base_partition": 0.21523738158007544,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.38947687160918776,
+            "opposition": 0.5834242250013694,
+            "apex_partition": 0.47784722216353737,
+            "base_partition": 0.22113311190057727,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.39055660341075293,
+            "opposition": 0.5841374248511251,
+            "apex_partition": 0.47880075010129586,
+            "base_partition": 0.2224665733760413,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.11–12",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ]
+          ],
+          "apex_partition": [
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "base_partition": [
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ],
+            [
+              "base_parts",
+              "straight",
+              "base_match",
+              "connector",
+              "foot_sectors",
+              "two_cycles"
+            ],
+            [
+              "radii",
+              "side_match",
+              "base_match",
+              "straight",
+              "connector",
+              "foot_sectors"
+            ]
+          ],
+          "perpendicular": [
+            [
+              "base_parts",
+              "straight",
+              "base_match",
+              "connector",
+              "foot_sectors",
+              "two_cycles"
+            ],
+            [
+              "radii",
+              "side_match",
+              "base_match",
+              "straight",
+              "connector",
+              "foot_sectors"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1,
+            "apex_partition": 1,
+            "base_partition": 1
+          },
+          "opposition": {
+            "SAS": 1,
+            "apex_partition": 1
+          },
+          "apex_partition": {
+            "opposition": 1,
+            "SAS": 1,
+            "base_partition": 1
+          },
+          "base_partition": {
+            "SAS": 1,
+            "apex_partition": 1,
+            "perpendicular": 2
+          },
+          "perpendicular": {
+            "base_partition": 2
+          }
+        },
+        "seen": [
+          "I.10",
+          "I.11",
+          "I.12",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.9"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.525,
+          "apex_partition": 0.55,
+          "base_partition": 0.5555555555555555,
+          "perpendicular": 0.5833333333333333
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.7541666666666667,
+            "apex_partition": 0.7583333333333333,
+            "base_partition": 0.7592592592592592,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7795115740740741,
+            "opposition": 0.8169053819444444,
+            "apex_partition": 0.8207396476337449,
+            "base_partition": 0.8321084104938271,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7864413704025206,
+            "opposition": 0.8230108077672218,
+            "apex_partition": 0.8268042568613897,
+            "base_partition": 0.8350978845313453,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7869719532205985,
+            "opposition": 0.8235698379229162,
+            "apex_partition": 0.8272560642678223,
+            "base_partition": 0.8353716092780129,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7870169129014063,
+            "opposition": 0.823612101169033,
+            "apex_partition": 0.8272945028174403,
+            "base_partition": 0.8353923031461681,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.6000000000000001,
+          "opposition": 0.6666666666666666,
+          "apex_partition": 0.6666666666666666,
+          "base_partition": 0.6666666666666666,
+          "perpendicular": 0.6666666666666666
+        },
+        "episodic": {
+          "SAS": 0.5,
+          "opposition": 0.525,
+          "apex_partition": 0.55,
+          "base_partition": 0.4444444444444444,
+          "perpendicular": 0.41666666666666663
+        },
+        "rounds": [
+          {
+            "SAS": 0.7000000000000001,
+            "opposition": 0.7541666666666667,
+            "apex_partition": 0.7583333333333333,
+            "base_partition": 0.7407407407407407,
+            "perpendicular": 0.736111111111111
+          },
+          {
+            "SAS": 0.778863425925926,
+            "opposition": 0.8169053819444444,
+            "apex_partition": 0.8202175282921811,
+            "base_partition": 0.8072209362139917,
+            "perpendicular": 0.8045267489711934
+          },
+          {
+            "SAS": 0.7855520346257716,
+            "opposition": 0.8229604618845915,
+            "apex_partition": 0.8260842941734896,
+            "base_partition": 0.8135178648869741,
+            "perpendicular": 0.8106669336919867
+          },
+          {
+            "SAS": 0.786189691733077,
+            "opposition": 0.8235006045618849,
+            "apex_partition": 0.8266211338005083,
+            "base_partition": 0.8140812683393419,
+            "perpendicular": 0.8112485250208108
+          },
+          {
+            "SAS": 0.7862471052345608,
+            "opposition": 0.8235511323901428,
+            "apex_partition": 0.8266702260584393,
+            "base_partition": 0.8141342990292524,
+            "perpendicular": 0.8113005615896753
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.2,
+          "opposition": 0.3333333333333333,
+          "apex_partition": 0.3333333333333333,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.20833333333333331,
+          "opposition": 0.5291666666666667,
+          "apex_partition": 0.18333333333333335,
+          "base_partition": 0.05555555555555555,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.2833333333333333,
+            "opposition": 0.5097222222222222,
+            "apex_partition": 0.39444444444444443,
+            "base_partition": 0.027777777777777776,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.3612542438271605,
+            "opposition": 0.5678746141975308,
+            "apex_partition": 0.452434799382716,
+            "base_partition": 0.08543595679012345,
+            "perpendicular": 0.00972222222222222
+          },
+          {
+            "SAS": 0.375785932355967,
+            "opposition": 0.5795356120059585,
+            "apex_partition": 0.46612156978737995,
+            "base_partition": 0.09865198072059327,
+            "perpendicular": 0.029902584876543205
+          },
+          {
+            "SAS": 0.37901029386574814,
+            "opposition": 0.5819567165901461,
+            "apex_partition": 0.46890572218870014,
+            "base_partition": 0.10448597382452296,
+            "perpendicular": 0.03452819325220764
+          },
+          {
+            "SAS": 0.3799332978315595,
+            "opposition": 0.5824722387385605,
+            "apex_partition": 0.4697167247227739,
+            "base_partition": 0.10578411063434776,
+            "perpendicular": 0.036570090838583036
+          }
+        ],
+        "questions": []
+      }
+    }
+  ],
+  "vector": [
+    {
+      "stage": "inizio",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {},
+        "links": {},
+        "seen": []
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.58359375,
+          "opposition": 0.6599934895833334,
+          "apex_partition": 0.669921875,
+          "base_partition": 0.6613769531250001,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.58359375,
+            "opposition": 0.6599934895833334,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.58359375,
+            "opposition": 0.6599934895833334,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.58359375,
+            "opposition": 0.6599934895833334,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.58359375,
+            "opposition": 0.6599934895833334,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.58359375,
+            "opposition": 0.6599934895833334,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.585693359375,
+          "opposition": 0.6582845052083334,
+          "apex_partition": 0.6631673177083334,
+          "base_partition": 0.6532389322916667,
+          "perpendicular": 0.6620279947916667
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.585693359375,
+            "opposition": 0.6582845052083334,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.585693359375,
+            "opposition": 0.6582845052083334,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.585693359375,
+            "opposition": 0.6582845052083334,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.585693359375,
+            "opposition": 0.6582845052083334,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.585693359375,
+            "opposition": 0.6582845052083334,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          }
+        ],
+        "questions": []
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.19389648437499998,
+          "opposition": 0.336669921875,
+          "apex_partition": 0.325927734375,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.0,
+          "opposition": 0.0,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.19389648437499998,
+            "opposition": 0.336669921875,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.19389648437499998,
+            "opposition": 0.336669921875,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.19389648437499998,
+            "opposition": 0.336669921875,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.19389648437499998,
+            "opposition": 0.336669921875,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.19389648437499998,
+            "opposition": 0.336669921875,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.4",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1
+          },
+          "opposition": {
+            "SAS": 1
+          }
+        },
+        "seen": [
+          "I.4"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.58359375,
+          "opposition": 0.6599934895833334,
+          "apex_partition": 0.669921875,
+          "base_partition": 0.6613769531250001,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.481689453125,
+          "opposition": 0.481689453125,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6838829994201661,
+            "opposition": 0.7418822646141052,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.765965558115781,
+            "opposition": 0.8036650804918415,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7728012675707072,
+            "opposition": 0.8110805179496586,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7736217186172105,
+            "opposition": 0.8116980641951501,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.773690044520606,
+            "opposition": 0.8117721847332916,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.585693359375,
+          "opposition": 0.6582845052083334,
+          "apex_partition": 0.6631673177083334,
+          "base_partition": 0.6532389322916667,
+          "perpendicular": 0.6620279947916667
+        },
+        "episodic": {
+          "SAS": 0.4874267578125,
+          "opposition": 0.4874267578125,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6866654306650162,
+            "opposition": 0.7415651430686315,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7679907288230521,
+            "opposition": 0.803675541885402,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.774802196095619,
+            "opposition": 0.8110315940134325,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7756089129945587,
+            "opposition": 0.81164770621296,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7756764802323041,
+            "opposition": 0.8117206755311865,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.19389648437499998,
+          "opposition": 0.336669921875,
+          "apex_partition": 0.325927734375,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.248779296875,
+          "opposition": 0.248779296875,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.2941674172878265,
+            "opposition": 0.41918131709098816,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.39772255837128445,
+            "opposition": 0.47898159324333955,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.41249570254851486,
+            "opposition": 0.5000329594717323,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.41769626161662704,
+            "opposition": 0.5030361408219377,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.418438171753696,
+            "opposition": 0.5040933444758537,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.5–6",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1
+          },
+          "opposition": {
+            "SAS": 1
+          }
+        },
+        "seen": [
+          "I.4",
+          "I.5",
+          "I.6"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.58359375,
+          "opposition": 0.6599934895833334,
+          "apex_partition": 0.669921875,
+          "base_partition": 0.6613769531250001,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.481689453125,
+          "opposition": 0.48678927951388884,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6838829994201661,
+            "opposition": 0.7427492517012138,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7660614823909124,
+            "opposition": 0.8043245463735934,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7728742315024906,
+            "opposition": 0.8117237130569926,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7736928823350518,
+            "opposition": 0.8123371177394165,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7737607500119742,
+            "opposition": 0.8124108272281616,
+            "apex_partition": 0.669921875,
+            "base_partition": 0.6613769531250001,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.585693359375,
+          "opposition": 0.6582845052083334,
+          "apex_partition": 0.6631673177083334,
+          "base_partition": 0.6532389322916667,
+          "perpendicular": 0.6620279947916667
+        },
+        "episodic": {
+          "SAS": 0.4874267578125,
+          "opposition": 0.4860975477430555,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6866654306650162,
+            "opposition": 0.7413380372303504,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7679658227845411,
+            "opposition": 0.8035030170520083,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7747832757975891,
+            "opposition": 0.8108632787018608,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7755904543425763,
+            "opposition": 0.8114804742239665,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7756581403851665,
+            "opposition": 0.8115535494593297,
+            "apex_partition": 0.6631673177083334,
+            "base_partition": 0.6532389322916667,
+            "perpendicular": 0.6620279947916667
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.19389648437499998,
+          "opposition": 0.336669921875,
+          "apex_partition": 0.325927734375,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.248779296875,
+          "opposition": 0.6381022135416666,
+          "apex_partition": 0.0,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.2941674172878265,
+            "opposition": 0.5483061174551646,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.4296217303379186,
+            "opposition": 0.5948118854466884,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.44111058055428326,
+            "opposition": 0.6162262450458522,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.446400814014335,
+            "opposition": 0.6180425502219242,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.44684951659503214,
+            "opposition": 0.618878898353823,
+            "apex_partition": 0.325927734375,
+            "base_partition": 0.0,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.9–10",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ]
+          ],
+          "apex_partition": [
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "base_partition": [
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1,
+            "apex_partition": 1,
+            "base_partition": 1
+          },
+          "opposition": {
+            "SAS": 1,
+            "apex_partition": 1
+          },
+          "apex_partition": {
+            "opposition": 1,
+            "SAS": 1,
+            "base_partition": 1
+          },
+          "base_partition": {
+            "SAS": 1,
+            "apex_partition": 1
+          }
+        },
+        "seen": [
+          "I.10",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.9"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.58359375,
+          "opposition": 0.6599934895833334,
+          "apex_partition": 0.669921875,
+          "base_partition": 0.6613769531250001,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.48409016927083326,
+          "opposition": 0.5139078776041667,
+          "apex_partition": 0.5408772786458333,
+          "base_partition": 0.4864908854166666,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6843828360239664,
+            "opposition": 0.7473595016532475,
+            "apex_partition": 0.7591877539952596,
+            "base_partition": 0.7437454660733541,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7672431201676388,
+            "opposition": 0.8111827704739527,
+            "apex_partition": 0.8203075661492539,
+            "base_partition": 0.8084817301020824,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7742274934767004,
+            "opposition": 0.8175484310480675,
+            "apex_partition": 0.8262473555969231,
+            "base_partition": 0.81493845178459,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7749183542094233,
+            "opposition": 0.8181198352589931,
+            "apex_partition": 0.8268038216812043,
+            "base_partition": 0.8155180299627232,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7749812258813157,
+            "opposition": 0.8181749821810067,
+            "apex_partition": 0.8268555678254145,
+            "base_partition": 0.8155739657643486,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.585693359375,
+          "opposition": 0.6582845052083334,
+          "apex_partition": 0.6631673177083334,
+          "base_partition": 0.6532389322916667,
+          "perpendicular": 0.6620279947916667
+        },
+        "episodic": {
+          "SAS": 0.48765055338541663,
+          "opposition": 0.5132670084635417,
+          "apex_partition": 0.5413248697916666,
+          "base_partition": 0.48787434895833326,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.6867117906610171,
+            "opposition": 0.7459801500870122,
+            "apex_partition": 0.7543352716498904,
+            "base_partition": 0.7378268473678166,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.768516542096616,
+            "opposition": 0.8100396978220218,
+            "apex_partition": 0.8165442609703741,
+            "base_partition": 0.8039425213658611,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7755482410116559,
+            "opposition": 0.8164416088641686,
+            "apex_partition": 0.8226197945981905,
+            "base_partition": 0.8105499152422269,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7762457974159213,
+            "opposition": 0.8170242708817481,
+            "apex_partition": 0.823194187503831,
+            "base_partition": 0.8111512790258846,
+            "perpendicular": 0.6620279947916667
+          },
+          {
+            "SAS": 0.7763100681315149,
+            "opposition": 0.8170808134469879,
+            "apex_partition": 0.8232481153149924,
+            "base_partition": 0.8112096364439837,
+            "perpendicular": 0.6620279947916667
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.19389648437499998,
+          "opposition": 0.336669921875,
+          "apex_partition": 0.325927734375,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.20646158854166666,
+          "opposition": 0.52667236328125,
+          "apex_partition": 0.17826334635416666,
+          "base_partition": 0.16414388020833331,
+          "perpendicular": 0.0
+        },
+        "rounds": [
+          {
+            "SAS": 0.27711119055747985,
+            "opposition": 0.511348731815815,
+            "apex_partition": 0.3860089232524236,
+            "base_partition": 0.08207194010416666,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.35971337152262395,
+            "opposition": 0.5680547666158537,
+            "apex_partition": 0.44836711607074475,
+            "base_partition": 0.1885938380249667,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.37873863485636194,
+            "opposition": 0.580450903950859,
+            "apex_partition": 0.4659764906272989,
+            "base_partition": 0.21187989709201213,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.3832330875561138,
+            "opposition": 0.5835836773471569,
+            "apex_partition": 0.4698953113733841,
+            "base_partition": 0.21776479045664604,
+            "perpendicular": 0.0
+          },
+          {
+            "SAS": 0.3843241124622173,
+            "opposition": 0.5843031297764624,
+            "apex_partition": 0.47086321546401155,
+            "base_partition": 0.21911627691666033,
+            "perpendicular": 0.0
+          }
+        ],
+        "questions": []
+      }
+    },
+    {
+      "stage": "I.11–12",
+      "observed": {
+        "arms": 1,
+        "side_match": 1,
+        "connector": 1,
+        "straight": 1,
+        "foot_sectors": 1
+      },
+      "memory": {
+        "episodes": {
+          "SAS": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "opposition": [
+            [
+              "arms",
+              "two_cycles",
+              "side_match",
+              "apex_match"
+            ],
+            [
+              "arms",
+              "side_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "base_angles_match",
+              "base_edge"
+            ],
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ]
+          ],
+          "apex_partition": [
+            [
+              "arms",
+              "side_match",
+              "connector",
+              "two_cycles",
+              "apex_sectors"
+            ],
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ]
+          ],
+          "base_partition": [
+            [
+              "arms",
+              "side_match",
+              "apex_match",
+              "two_cycles",
+              "connector",
+              "base_parts"
+            ],
+            [
+              "base_parts",
+              "straight",
+              "base_match",
+              "connector",
+              "foot_sectors",
+              "two_cycles"
+            ],
+            [
+              "radii",
+              "side_match",
+              "base_match",
+              "straight",
+              "connector",
+              "foot_sectors"
+            ]
+          ],
+          "perpendicular": [
+            [
+              "base_parts",
+              "straight",
+              "base_match",
+              "connector",
+              "foot_sectors",
+              "two_cycles"
+            ],
+            [
+              "radii",
+              "side_match",
+              "base_match",
+              "straight",
+              "connector",
+              "foot_sectors"
+            ]
+          ]
+        },
+        "links": {
+          "SAS": {
+            "opposition": 1,
+            "apex_partition": 1,
+            "base_partition": 1
+          },
+          "opposition": {
+            "SAS": 1,
+            "apex_partition": 1
+          },
+          "apex_partition": {
+            "opposition": 1,
+            "SAS": 1,
+            "base_partition": 1
+          },
+          "base_partition": {
+            "SAS": 1,
+            "apex_partition": 1,
+            "perpendicular": 2
+          },
+          "perpendicular": {
+            "base_partition": 2
+          }
+        },
+        "seen": [
+          "I.10",
+          "I.11",
+          "I.12",
+          "I.4",
+          "I.5",
+          "I.6",
+          "I.9"
+        ]
+      },
+      "response": {
+        "direct": {
+          "SAS": 0.58359375,
+          "opposition": 0.6599934895833334,
+          "apex_partition": 0.669921875,
+          "base_partition": 0.6613769531250001,
+          "perpendicular": 1.0
+        },
+        "episodic": {
+          "SAS": 0.48409016927083326,
+          "opposition": 0.5139078776041667,
+          "apex_partition": 0.5408772786458333,
+          "base_partition": 0.5488688151041666,
+          "perpendicular": 0.5800577799479166
+        },
+        "rounds": [
+          {
+            "SAS": 0.6843828360239664,
+            "opposition": 0.7473595016532475,
+            "apex_partition": 0.7591877539952596,
+            "base_partition": 0.754306768377622,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7676320084671082,
+            "opposition": 0.8111827704739527,
+            "apex_partition": 0.8206042834242603,
+            "base_partition": 0.8283371922035122,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7749695370753519,
+            "opposition": 0.8175787431015183,
+            "apex_partition": 0.826816115803967,
+            "base_partition": 0.8314472382858272,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7755482998268994,
+            "opposition": 0.8181777886311666,
+            "apex_partition": 0.8272893312576761,
+            "base_partition": 0.8317385245859877,
+            "perpendicular": 1.0
+          },
+          {
+            "SAS": 0.7755985083683328,
+            "opposition": 0.8182242987833211,
+            "apex_partition": 0.8273306051203446,
+            "base_partition": 0.8317611401794117,
+            "perpendicular": 1.0
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "without_foot_sectors": {
+        "direct": {
+          "SAS": 0.585693359375,
+          "opposition": 0.6582845052083334,
+          "apex_partition": 0.6631673177083334,
+          "base_partition": 0.6532389322916667,
+          "perpendicular": 0.6620279947916667
+        },
+        "episodic": {
+          "SAS": 0.48765055338541663,
+          "opposition": 0.5132670084635417,
+          "apex_partition": 0.5413248697916666,
+          "base_partition": 0.4375813802083333,
+          "perpendicular": 0.4124348958333333
+        },
+        "rounds": [
+          {
+            "SAS": 0.6867117906610171,
+            "opposition": 0.7459801500870122,
+            "apex_partition": 0.7543352716498904,
+            "base_partition": 0.7291070255968306,
+            "perpendicular": 0.7317237191730076
+          },
+          {
+            "SAS": 0.7681978300726375,
+            "opposition": 0.8100396978220218,
+            "apex_partition": 0.8162943431616005,
+            "base_partition": 0.7979526516086333,
+            "perpendicular": 0.8001844615761895
+          },
+          {
+            "SAS": 0.7753201749597816,
+            "opposition": 0.8164163312928336,
+            "apex_partition": 0.8224389850614091,
+            "base_partition": 0.8045982189496778,
+            "perpendicular": 0.806648838550368
+          },
+          {
+            "SAS": 0.7760207286401606,
+            "opposition": 0.817006094941507,
+            "apex_partition": 0.8230163455685453,
+            "base_partition": 0.8052191401355699,
+            "perpendicular": 0.8072728353819522
+          },
+          {
+            "SAS": 0.776086082217881,
+            "opposition": 0.817062902666277,
+            "apex_partition": 0.8230711233557804,
+            "base_partition": 0.8052790120710097,
+            "perpendicular": 0.8073311378312055
+          }
+        ],
+        "questions": [
+          "SAS",
+          "opposition",
+          "apex_partition",
+          "base_partition",
+          "perpendicular"
+        ]
+      },
+      "converse_probe": {
+        "direct": {
+          "SAS": 0.19389648437499998,
+          "opposition": 0.336669921875,
+          "apex_partition": 0.325927734375,
+          "base_partition": 0.0,
+          "perpendicular": 0.0
+        },
+        "episodic": {
+          "SAS": 0.20646158854166666,
+          "opposition": 0.52667236328125,
+          "apex_partition": 0.17826334635416666,
+          "base_partition": 0.055324978298611105,
+          "perpendicular": 0.00091552734375
+        },
+        "rounds": [
+          {
+            "SAS": 0.27711119055747985,
+            "opposition": 0.511348731815815,
+            "apex_partition": 0.3860089232524236,
+            "base_partition": 0.027662489149305552,
+            "perpendicular": 0.000457763671875
+          },
+          {
+            "SAS": 0.3551246401465862,
+            "opposition": 0.5680547666158537,
+            "apex_partition": 0.4444696423767591,
+            "base_partition": 0.08415833086241079,
+            "perpendicular": 0.010135202865219777
+          },
+          {
+            "SAS": 0.36960215324164175,
+            "opposition": 0.5797252148486898,
+            "apex_partition": 0.45816683450591106,
+            "base_partition": 0.0974161932927738,
+            "perpendicular": 0.029899695854424715
+          },
+          {
+            "SAS": 0.37285971334320456,
+            "opposition": 0.5821345458004316,
+            "apex_partition": 0.4609895639911809,
+            "base_partition": 0.10317639166846754,
+            "perpendicular": 0.0345378235663262
+          },
+          {
+            "SAS": 0.373786767779928,
+            "opposition": 0.5826544955134999,
+            "apex_partition": 0.46180811260115107,
+            "base_partition": 0.104482919334172,
+            "perpendicular": 0.036552970114473296
+          }
+        ],
+        "questions": []
+      }
+    }
+  ]
+}
