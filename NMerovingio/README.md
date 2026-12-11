@@ -69,6 +69,11 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.9 — dalle rette incidenti al parallelogramma
+
+- [Protocollo](experiments/line_sweep/README.md) per formare due letture della stessa figura scambiando i ruoli di supporti e trasversali.
+- [Risultati](experiments/line_sweep/results/REPORT.md) e [vista interattiva da scaricare](experiments/line_sweep/results/explore.html) confrontano vettori, simbolico esatto e simbolico graduato su 2.401 configurazioni e tre figure concorrenti.
+
 ### Panoptikon v0.8 — soglie attentive e richiamo senza obiettivo
 
 - [Protocollo](experiments/attention_thresholds/README.md) per misurare quanti indizi bastano ad attivare cinque gruppi dopo sette episodi del libro I.
