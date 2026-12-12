@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merovingio · La prima costruzione di III.3</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.48 system-ui,sans-serif;color:#192f37;background:#f7f6f1;margin:0}main{max-width:1090px;width:94%;margin:30px auto}h1{font:500 clamp(31px,4vw,47px)/1.13 Georgia,serif;margin:10px 0 12px}h2{font-size:18px;margin:0 0 9px}p{margin:8px 0 13px;max-width:96ch}.top{color:#086d61;letter-spacing:2px;font-size:12px;font-weight:720}.layout{display:grid;grid-template-columns:1fr 1.16fr;gap:18px;margin:16px 0}section{border:1px solid #d5dcda;background:white;border-radius:16px;padding:20px;min-width:0}svg{width:100%;display:block;max-height:378px}svg text{font:italic 18px Georgia,serif;fill:#192f37;paint-order:stroke;stroke:white;stroke-width:4px}svg path,svg line{stroke-linecap:round;stroke-linejoin:round}select,button{background:white;border:1px solid #aebfbc;border-radius:7px;padding:8px 10px;font:inherit;font-size:14px;cursor:pointer;color:inherit;max-width:100%}button[aria-pressed=true]{background:#192f37;color:white}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.green{color:#086d61}.rust{color:#ae4818}.muted,small{font-size:14px;color:#516368}.stat{padding:10px 13px;background:#f5f7f6;border-radius:8px;font-variant-numeric:tabular-nums;margin:10px 0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 5px;border-bottom:1px solid #e3e9e7;font-variant-numeric:tabular-nums}th:last-child,td:last-child{text-align:right}tr.active{background:#e2f1e9}#finding{border-left:3px solid #ae4818;padding-left:13px;margin:18px 0 12px}footer{border-top:1px solid #d5dcda;padding-top:10px}a{color:#086d61}label{font-weight:600}button:hover{border-color:#086d61}@media(max-width:790px){.layout{grid-template-columns:1fr}section{padding:14px}main{margin:18px auto}td,th{font-size:13px;overflow-wrap:anywhere}select{width:100%}}
+</style>
+<main><div class="top">MEROVINGIO &nbsp; / &nbsp; PANOPTIKON 0.11</div>
+<h1>Quali segmenti aggiungere alla corda?</h1>
+<p>Il sistema ha visto soltanto triangoli. Ora può proporre due segmenti fra i punti disponibili. Cambia gli indizi e confronta le prime scelte con la costruzione di Euclide.</p>
+<div class="row"><label for="case">Indizi</label><select id="case"></select><label for="premise">Premessa</label><select id="premise"><option value="midpoint">AM = MB</option><option value="right">CD ⟂ AB</option></select></div>
+<div class="layout"><section>
+<div class="row"><button id="before">Figura iniziale</button><button id="after">Proposta</button><select id="method" aria-label="Metodo"></select></div>
+<svg id="figure" viewBox="0 0 398 390" role="img" aria-label="Corda e coppia di segmenti proposta"></svg>
+<p id="info" class="stat"></p><div id="alternatives" class="row"></div>
+<small>La circonferenza sullo sfondo serve al lettore. Le linee arancioni sono ipotesi. Il programma riceve soltanto il grafo e le relazioni dichiarate.</small>
+</section>
+<section>
+<h2 id="title"></h2>
+<p id="desc" class="muted"></p>
+<table><thead><tr><th>Metodo</th><th>Al primo posto</th><th>Solo OA + OB</th></tr></thead><tbody id="results"></tbody></table>
+<p class="muted">Prime proposte della codifica 0. L’ultima colonna misura la scelta unica sui 16 seed vettoriali. Gli altri metodi sono deterministici.</p>
+<p id="finding"></p>
+</section></div>
+<footer class="muted"><strong>Prova decisiva.</strong> Passa da «O punto medio di CD» a «Raggi uguali». Poi scegli «Due corde, una marcata» e «Due corde marcate». Nel secondo caso la simmetria fra le corde rende equivalenti due proposte. <a href="https://mathcs.clarku.edu/~djoyce/java/elements/bookIII/propIII3.html">Euclide III.3</a></footer>
+</main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id);
+for(const [k,v] of Object.entries(data.titles))$('case').add(new Option(v,k));
+for(const [k,v] of Object.entries(data.methods))$('method').add(new Option(v,k));
+$('case').value='circle';
+let show=true,index=0;
+const notes={lines:'Sono disponibili soltanto le rette, i punti e la premessa.',centre:'O è indicato come punto medio di CD. Il confronto non usa ancora il legame con la circonferenza.',circle:'Tutti i punti della circonferenza sono equidistanti da O. OA e OB non sono tracciati.',extra:'Due punti in più sulla circonferenza e un punto interno competono per le nuove connessioni.',second_chord:'AB e PQ sono entrambe corde. La premessa riguarda soltanto AB.',two_marks:'Lo stesso indizio è disponibile su entrambe le corde.',bare:'Restano la corda, il centro e altri punti sul cerchio. Non è data alcuna premessa su M.',false_hub:'Controllo artificiale. Le distanze uguali sono attribuite a X, in conflitto con il disegno.',off_centre:'Il centro non è disponibile. X è un altro punto sulla retta e non ha il ruolo di centro.'};
+function render(){
+ const k=$('case').value,m=$('method').value,d=$('premise').value,r=data.cases[k][d],g=r.figure,top=r.methods[m].top,pair=top[index];
+ $('premise').disabled=k==='bare';$('before').setAttribute('aria-pressed',String(!show));$('after').setAttribute('aria-pressed',String(show));
+ $('desc').textContent=notes[k];$('title').textContent=r.size+' coppie candidate';
+ const pos=a=>[199+152*g.positions[a][0],194-152*g.positions[a][1]];
+ let svg='<circle cx="199" cy="194" r="152" fill="#fafcfb" stroke="#79918e" stroke-width="1.8"/>';
+ const line=(a,b,c,w)=>{svg+='<path d="M'+pos(a)+' L'+pos(b)+'" stroke="'+c+'" stroke-width="'+w+'" fill="none"/>'};
+ for(const stroke of g.strokes)line(stroke[0],stroke[stroke.length-1],'#19363d',2.2);
+ for(const z of (k==='bare'?[]:k==='two_marks'?['M','N']:['M'])){
+   const [x,y]=pos(z);
+   if(d==='right')svg+='<path d="M'+x+' '+(y-14)+' h14 v14" stroke="#086d61" stroke-width="2.4" fill="none"/>';
+   else for(const sign of [-1,1])svg+='<path d="M'+(x+sign*60-3)+' '+(y-6)+' l6 12" stroke="#086d61" stroke-width="2.5"/>';
+ }
+ if(show)for(const e of pair)line(e[0],e[1],'#ae4818',3.3);
+ for(const a of Object.keys(g.positions)){
+   const [x,y]=pos(a),dx=({A:-20,P:-20,C:10,D:10,O:-20,M:9,N:10})[a]??10;
+   svg+='<circle cx="'+x+'" cy="'+y+'" r="3.7" fill="#192f37"/><text x="'+(x+dx)+'" y="'+(y+(a==='M'?19:-6))+'">'+a+'</text>'
+ }
+ $('figure').innerHTML=svg;
+ $('info').textContent=show?pair.join(' + ')+(top.length===1?' · prima scelta unica':' · una delle '+top.length+' prime scelte'):'Nessun segmento aggiunto';
+ $('alternatives').innerHTML='';
+ if(show&&top.length>1)top.forEach((v,i)=>{const b=document.createElement('button');b.textContent=v.join(' + ');b.setAttribute('aria-pressed',String(i===index));b.onclick=()=>{index=i;render()};$('alternatives').append(b)});
+ $('results').innerHTML=Object.entries(data.methods).map(([id,label])=>{
+  const a=r.methods[id],t=a.top;
+  return '<tr class="'+(id===m?'active':'')+'"><td>'+label+'</td><td>'+(t.length>1?t.length+' alla pari':t[0].join(' + '))+'</td><td>'+(a.unique===null?'—':(100*a.unique).toLocaleString('it-IT',{maximumFractionDigits:2})+'%')+'</td></tr>'
+ }).join('');
+ $('finding').textContent=k==='off_centre'?'Il bersaglio è assente. I metodi propongono comunque una coppia.':k==='false_hub'?'Il sistema può seguire l’indizio errato. Non verifica le lunghezze usando le coordinate.':k==='two_marks'?'La parità riflette due scelte geometricamente equivalenti.':k==='lines'||k==='centre'?'Con questi descrittori i triangoli su AB con vertice C, O oppure D hanno le stesse relazioni.':'Anche il conteggio delle relazioni può riuscire senza la memoria dei triangoli. Un primo posto da solo non prova che l’esperienza sia necessaria.';
+}
+for(const id of ['case','premise','method'])$(id).onchange=()=>{index=0;render()};
+$('before').onclick=()=>{show=false;render()};$('after').onclick=()=>{show=true;render()};render()
+</script></html>

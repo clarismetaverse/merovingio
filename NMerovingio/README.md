@@ -69,6 +69,11 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.11 — dai triangoli alla corda di III.3
+
+- [Protocollo](experiments/chord_transfer/README.md) per proporre due segmenti nella figura di III.3 con una memoria di soli triangoli.
+- [Risultati](experiments/chord_transfer/results/REPORT.md) e [vista interattiva da scaricare](experiments/chord_transfer/results/explore.html) confrontano vettori, simbolico e conteggio senza esperienza.
+
 ### Panoptikon v0.10 — ritornare alle stesse rette dopo ogni esperienza
 
 - [Protocollo](experiments/experience_attention/README.md) per aggiornare i vettori degli elementi e confrontare il richiamo con due letture simboliche a geometria invariata.
