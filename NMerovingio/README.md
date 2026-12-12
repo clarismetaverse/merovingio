@@ -69,6 +69,11 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.10 — ritornare alle stesse rette dopo ogni esperienza
+
+- [Protocollo](experiments/experience_attention/README.md) per aggiornare i vettori degli elementi e confrontare il richiamo con due letture simboliche a geometria invariata.
+- [Risultati](experiments/experience_attention/results/REPORT.md) e [vista interattiva da scaricare](experiments/experience_attention/results/explore.html) distinguono il contributo delle appartenenze dalla somiglianza fra angoli.
+
 ### Panoptikon v0.9 — dalle rette incidenti al parallelogramma
 
 - [Protocollo](experiments/line_sweep/README.md) per formare due letture della stessa figura scambiando i ruoli di supporti e trasversali.

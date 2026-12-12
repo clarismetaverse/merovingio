@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merovingio · Ritornare alle stesse rette</title>
+<style>
+*{box-sizing:border-box}body{--ink:#172e37;--muted:#516368;--paper:#f7f6f1;--teal:#086d61;--rust:#aa481c;--blue:#415895;--border:#d4dcd8;margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1160px,94%);margin:30px auto}h1{font:500 clamp(31px,4vw,47px)/1.15 Georgia,serif;margin:8px 0 12px}
+h2{font-size:18px;margin:0 0 10px}p{margin:6px 0 12px;max-width:90ch}small,.muted{color:var(--muted);font-size:14px}
+.kicker{font-size:12px;letter-spacing:2px;font-weight:720;color:var(--teal)}
+nav,.choices,.legend,.between{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{margin:17px 0 12px}button,select{font:inherit;border:1px solid #becbc7;padding:8px 12px;border-radius:8px;background:#fff;color:inherit;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button:hover,select:hover{border-color:var(--teal)}:focus-visible{outline:3px solid #de974b;outline-offset:3px}
+.choices{font-size:14px;gap:10px 24px;margin-bottom:16px}.choices label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.layout{display:grid;grid-template-columns: minmax(0,.88fr) minmax(0,1.3fr);gap:18px}
+section{padding:21px;border:1px solid var(--border);border-radius:16px;background:#fff;min-width:0}
+.between{justify-content:space-between}.between h2{margin:0}
+#scene{display:block;width:100%;margin:12px 0;background:#f8faf8;border-radius:10px}
+#scene text{font:italic 18px Georgia,serif;paint-order:stroke;stroke:#f8faf8;stroke-width:4;stroke-linejoin:round;fill:var(--ink)}
+.tag{font-size:14px;font-weight:650;background:#edf2f0;padding:5px 9px;border-radius:5px}
+.teal{color:var(--teal)}.rust{color:var(--rust)}.blue{color:var(--blue)}.legend{font-size:13px;margin:10px 0 4px;gap:6px 17px}
+.legend span:before{content:' ';display:inline-block;width:11px;height:7px;margin:0 5px 1px 0;background:currentColor;border-radius:2px}
+.metric{padding:10px 0 8px;border-top:1px solid var(--border)}.metric:first-child{border-top:none}
+.metric strong{font-size:15px}.line{display:grid;grid-template-columns:1fr 50px;gap:8px;align-items:center;font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+.track{background:#edf0ef;border-radius:3px;height:8px;position:relative}
+.raw .track:after{position:absolute;content:'';height:12px;left:40%;border-left:1.5px dashed var(--ink);top:-2px}
+.fill{height:100%;background:currentColor;border-radius:3px}
+.note{font-size:14px;border-top:1px solid var(--border);margin-top:16px;padding-top:12px}
+.stat{font:500 32px/1.2 Georgia,serif;color:var(--teal)}
+footer{margin-top:16px;padding:12px 0;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+footer p{max-width:112ch}#expl{font-size:14px}#roles{padding-left:22px;font-size:14px;margin:6px 0}
+#roles li{padding:2px 0}#roles li:last-child{font-weight:650;color:var(--teal)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}section{padding:15px}main{margin:18px auto}nav button{flex-grow:1;font-size:14px;padding:7px}#scene{max-height:210px}.choices label{width:100%;justify-content:space-between}}
+</style>
+<main>
+<div class="kicker">MEROVINGIO &nbsp; / &nbsp; PANOPTIKON 0.10</div>
+<h1>Ritornare alle stesse rette</h1>
+<p>La figura rimane identica. Cambia la storia di chi la osserva. Scegli un’esperienza e guarda quali domande vengono richiamate tornando all’incrocio di partenza.</p>
+<nav aria-label="Esperienze accumulate"></nav>
+<div class="choices">
+<label>Memoria <select id="mode"></select></label>
+<label>Rette <select id="identity"><option value="fixed">Già incontrate</option><option value="fresh">Identità nuove</option></select></label>
+<label>Misura <select id="metric"><option value="support">Punteggio grezzo</option><option value="share">Quota di attenzione</option><option value="member">Appartenenza</option><option value="angle">Somiglianza angolare</option></select></label>
+</div>
+<div class="layout">
+<section>
+<div class="between"><h2>La figura di prova</h2><span class="tag">Angolo acuto 47,7°</span></div>
+<svg id="scene" viewBox="0 0 420 184" role="img" aria-label="Le due rette incidenti in O della versione precedente">
+<path d="M0 119 H420 M101.82 0 L269.09 184" stroke="#086d61" stroke-width="2.6" fill="none"/>
+<path d="M238 119 A28 28 0 0 1 228.83 139.72 M182 119 A28 28 0 0 1 191.17 98.28" stroke="#aa481c" stroke-width="2.6" fill="none"/>
+<circle cx="210" cy="119" r="4" fill="#172e37"/>
+<text id="p" x="30" y="108">p</text><text id="q" x="113" y="33">q</text><text x="218" y="108">O</text>
+</svg>
+<div class="between"><div><div class="stat" id="local"></div><small>Quota locale · vettori</small></div><div><div class="stat" id="count"></div><small>Domande aperte · vettori</small></div></div>
+<div class="note"><b id="owner"></b><ol id="roles"></ol><p id="delta" class="muted"></p></div>
+<div class="note" id="expl"></div>
+</section>
+<section>
+<div class="between"><h2 id="heading">Domande disponibili</h2><span class="tag" id="stage"></span></div>
+<div class="legend"><span class="teal">Vettori 8.192</span><span class="rust">Simbolico graduato</span><span class="blue">Simbolico esatto</span></div>
+<div id="bars"></div>
+<small id="hint"></small>
+</section>
+</div>
+<footer>
+<p><b>Prova il controllo sulla diagonale.</b> Passa da «Memoria completa» a «Solo angoli delle rette osservate», poi a «Diagonale BD». Con AC l’angolo più simile a quello dell’incrocio è legato agli altri due lati del parallelogramma. Confronta la sesta domanda nei tre casi.</p>
+<p>La vista mostra il seed 0. I punteggi non sono probabilità. Le sei domande sono predisposte e diventano disponibili con gli episodi. Una domanda sulla diagonale non implica che la figura contenga già un quadrilatero.</p>
+</footer>
+</main>
+<script>
+const data=__DATA__,C=data.contract,$=id=>document.getElementById(id);
+let index=5;
+const fmt=(x,n=3)=>x.toFixed(n).replace('.',','),pct=x=>fmt(100*x,1)+'%';
+const roles=['Braccio dell’incrocio','Lato del triangolo','Supporto tagliato da u','Supporto tagliato da u e v','Supporto e trasversale','Lato di un triangolo con diagonale comune'];
+const engineKeys=['v8192','graded','exact'];
+const notes={full:'Le appartenenze si accumulano e ogni angolo del gruppo può contribuire alla somiglianza.',frozen:'Le esperienze successive non entrano nella memoria.',static_elements:'Gli episodi si accumulano. Gli elementi conservano la rappresentazione del primo incrocio.',identity_only:'Il canale angolare è spento. Contano soltanto i ruoli degli elementi conosciuti.',shuffled:'Il supporto delle domande successive alla prima viene ruotato tra quelle già incontrate. La somma rimane invariata.',bound_angles:'Ciascuna retta può richiamare solo gli angoli a cui ha partecipato. AC formava con p e q angoli di 27,3°.',other_diagonal:'Il percorso finale usa BD. Con i lati del parallelogramma questa diagonale forma angoli acuti di 35,6° e 69,5°.'};
+const buttons=C.stages.map((s,i)=>{const b=document.createElement('button');b.textContent=(i+1)+' · '+s;b.onclick=()=>{index=i;render()};document.querySelector('nav').append(b);return b});
+Object.entries(data.cases).forEach(([key,name])=>$('mode').add(new Option(name,key)));
+function render(){
+ const mode=$('mode').value,identity=$('identity').value,metric=$('metric').value,fresh=identity==='fresh';
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));
+ const read=m=>data.trace[mode][m][index][identity],v=read('v8192');
+ $('stage').textContent=C.stages[index];$('p').textContent=fresh?'x':'p';$('q').textContent=fresh?'y':'q';
+ $('owner').textContent=fresh?'Nuove rette x e y':'Ruoli registrati per p e q';
+ const fixed=mode==='frozen'||mode==='static_elements';
+ $('roles').innerHTML=fresh?'':roles.slice(0,fixed?1:index+1).map(x=>'<li>'+x+'</li>').join('');
+ const delta=data.trace[mode].v8192[index].delta;
+ $('delta').textContent=fresh?'Nessun ruolo registrato per queste identità. Resta disponibile il confronto con gli angoli ricordati.':delta&&delta.updates.p?'Ultimo aggiornamento su 8.192 bit · p cambia in '+delta.updates.p.changed_bits+' posizioni, q in '+delta.updates.q.changed_bits+'.':'Nessun aggiornamento degli elementi in questa tappa.';
+ $('expl').textContent=notes[mode];
+ $('count').textContent=Object.values(v).filter(x=>x.open).length+' / 6';
+ $('local').textContent=Object.values(v).some(x=>x.support)?pct(v.local.share):'—';
+ $('bars').className=metric==='support'?'raw':'';
+ $('bars').innerHTML=Object.entries(C.questions).map(([k,name])=>'<div class="metric"><strong>'+name+'</strong>'+engineKeys.map((e,j)=>{
+ const row=read(e)[k],x=row[metric],cls=['teal','rust','blue'][j];
+ return '<div class="line '+cls+'" aria-label="'+data.labels[e]+'"><div class="track"><div class="fill" style="width:'+100*x+'%"></div></div><b>'+(metric==='share'?pct(x):fmt(x))+'</b></div>'
+ }).join('')+'</div>').join('');
+ $('hint').textContent=({support:'Una domanda si apre a 0,40. Il punteggio è la media fra appartenenza e somiglianza angolare.',share:'Ogni quota è calcolata sul totale del proprio metodo. In assenza di supporto tutte le barre restano a zero.',angle:'Si confrontano gli angoli acuti osservati. Nel simbolico esatto devono coincidere al decimo di grado.',member:'Il confronto interroga i ruoli letti da ciascuna retta. Con identità nuove questa componente vale zero.'})[metric];
+}
+for(const k of ['mode','identity','metric'])$(k).onchange=render;
+render();
+</script>
+</html>
