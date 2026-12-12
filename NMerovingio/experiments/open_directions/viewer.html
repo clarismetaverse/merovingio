@@ -1,0 +1,55 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merovingio · Dopo il triangolo</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1120px;background:#f6f5ee;color:#192f34;font:16px/1.5 system-ui}h1,h2,p{margin:0 0 12px}h1{font:normal clamp(33px,5vw,58px) Georgia;letter-spacing:-.04em}h2{font:normal 25px Georgia}header,section{padding:20px 0;border-bottom:1px solid #bec8bf}small,label{font-size:13px;color:#425d60}b,output{color:#006d65}select{font:inherit;display:block;padding:9px;border:1px solid #aebfb7;border-radius:6px;background:white;color:inherit;width:100%}.controls,.grid,.pair{display:grid;gap:15px;grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1.65fr;gap:30px}.pair{grid-template-columns:1fr 1fr;text-align:center}article{padding:16px;background:white;border-radius:10px}svg{display:block;width:100%;height:166px}input{width:100%;accent-color:#006d65}table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:6px 3px;border-bottom:1px solid #e3e7df}th:first-child,td:first-child{text-align:left}.neg{color:#984726}.pos{color:#006d65}#diff{font-size:21px;font-variant-numeric:tabular-nums}summary{cursor:pointer} @media(max-width:720px){.controls,.grid{grid-template-columns:1fr}article{padding:10px}.pair{gap:4px}table{font-size:12px}svg{height:135px}}
+</style>
+<header><b>MEROVINGIO　 /　 PANOPTIKON　 0.12</b>
+<h1>Dopo il triangolo inscritto</h1>
+<p>Quali raggruppamenti attirano di più l’attenzione dopo una sola esperienza? Sposta il cursore. Le due figure di prova rimangono identiche.</p>
+<div class="controls"><label>Esperienza<select id="hist"><option value="inscribed">Triangolo inscritto</option><option value="matched">Curva comune + 3 singole</option><option value="split">Tre coppie + curva esterna al focus</option><option value="detached">Curva senza contatti</option><option value="frozen">Memoria ferma al triangolo</option></select></label>
+<label>Cosa conserva la memoria<select id="mode"><option value="whole">Ogni gruppo intero</option><option value="parts">Gruppi e sottogruppi</option><option value="pairs">Solo singoli e coppie</option><option value="contacts">Solo singoli</option></select></label>
+<label>Dimensioni del vettore<select id="dim"><option>8192</option><option>2048</option><option>512</option></select></label></div></header>
+<section class="grid"><article><h2>Esperienza <output id="num"></output></h2><div id="scene"></div>
+<input type="range" min="0" max="6" value="2" id="step" aria-label="Fase"><b id="stage"></b><p id="note"></p></article>
+<div><h2>Stesse coppie, raggruppamento diverso</h2>
+<div class="pair"><article><div id="joint"></div>A · Curva comune<br><b id="a"></b></article><article><div id="split"></div>B · Curve distinte<br><b id="b"></b></article></div>
+<div id="diff"></div><small id="sym"></small><p>Ogni punto tocca due curve. Ogni coppia ne condivide una. Solo in A una curva passa per tutti e tre i punti. I numeri indicano somiglianze medie su 24 codifiche.</p></div></section>
+<section><h2>Dove si sposta l’attenzione?</h2>
+<p>Variazione rispetto al triangolo chiuso della fase 2. Il verde indica un aumento. Il simbolico confronta gli stessi gruppi per identità e frequenza.</p>
+<table><thead><tr><th>Figura di prova</th><th>Vettore</th><th>Δ vett.</th><th>Δ simb.</th></tr></thead><tbody id="rows"></tbody></table>
+</section><section><h2>Il costo dell’apertura</h2>
+<p>Alla fase 3, con il triangolo inscritto e 8192 dimensioni, conservare i sottogruppi fa salire 68 configurazioni su 70 prive della tripla originale. Anche il simbolico ne favorisce 68. La preferenza per A passa da 23 semi su 24 a 16 su 24.</p>
+<details><summary>Che cosa sa già il sistema?</summary><p>Il vertice, i due estremi e i contatti sono forniti. Le figure illustrano i dati di incidenza. Il sistema riceve tipi di oggetti e punti, senza nomi geometrici o coordinate. La selezione delle figure di prova è esterna. Il coseno misura affinità, senza dimostrare la validità geometrica. Il controllo di identità esatta dei pacchetti interi è nel rapporto.</p></details></section>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), fmt=x=>x.toFixed(5).replace('.',','), delta=x=>(x>0?'+':'')+fmt(x);
+const P=[[0,-60],[-48,36],[48,36]], masks={inscribed:[7],matched:[7,1,2,4],split:[3,5,6,0],detached:[0],frozen:[]};
+function draw(ms,closed=false,center=false,rays=false){
+ let s='<svg viewBox="-93 -98 186 184" aria-hidden="true">';
+ function dot([x,y],r,fill='none',stroke='#c26a36'){s+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="1.7"/>'}
+ function line([x,y],[a,b],col='#173944'){s+='<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+col+'" stroke-width="3"/>'}
+ for(let m of ms){
+ let q=P.filter((_,i)=>m&(1<<i));
+ if(q.length===3)dot([0,0],60);
+ if(!q.length)dot([0,0],11);
+ if(q.length===1)dot(q[0].map(x=>x*1.22),13.2);
+ if(q.length===2){let [[x,y],[a,b]]=q;dot([(x+a)/2,(y+b)/2],Math.hypot(x-a,y-b)/2)}
+ }
+ line(P[0],P[1]);line(P[0],P[2]);if(closed)line(P[1],P[2]);
+ if(rays)P.forEach(p=>line(p,[0,0],'#00847c'));
+ if(center)dot([0,0],3,'#00847c','#00847c');
+ P.forEach(p=>dot(p,4,'#173944','white'));return s+'</svg>'
+}
+el('joint').innerHTML=draw(masks.matched);el('split').innerHTML=draw(masks.split);
+const names={open:'Angolo iniziale',closed:'Triangolo chiuso',bare_ring:'Due bracci sulla stessa curva',partial:'Un braccio sulla curva',ends:'Solo estremi sulla curva',single:'Solo vertice sulla curva',double:'Una curva per braccio',new_vertex:'Estremi sulla curva e vertice marcato',spokes:'Tre segmenti verso un punto interno',other_kind:'Tripla di tipo sconosciuto',joint:'A · Curva comune',split:'B · Curve distinte'};
+function render(){
+ let i=+el('step').value,h=el('hist').value,d=data[h][el('mode').value],v=d[el('dim').value].trace,t=d.symbolic.trace;
+ el('scene').innerHTML=draw(i>=2&&i<6?masks[h]:[],i>0&&i<5,i===3||i===4,i===4);
+ el('num').textContent=(i+1)+'/7';el('stage').textContent=['Due bracci','Chiusura','Contesto della prova','Punto interno','Tre segmenti interni','Rimozione del terzo lato','Ritorno alla figura iniziale'][i];
+ el('note').textContent=h==='frozen'&&i>=2?'Nessun aggiornamento dal passo 2.':['Il focus è già assegnato.','Questo è il riferimento di tutti i Δ.','Qui si misura il primo trasferimento.','Il punto è fuori dal focus. La memoria resta ferma.','Il focus registra solo i contatti locali.','La figura aperta entra direttamente in memoria.','La figura iniziale viene osservata di nuovo.'][i];
+ el('a').textContent=fmt(v[i].joint);el('b').textContent=fmt(v[i].split);
+ el('diff').textContent='A − B　'+delta(v[i].gap);el('sym').textContent='Scarto simbolico　'+delta(t[i].gap);
+ let cell=x=>'<td class="'+(x<0?'neg':'pos')+'">'+delta(x)+'</td>';
+ el('rows').innerHTML=Object.entries(names).map(([k,n])=>'<tr><td>'+n+'</td><td>'+fmt(v[i][k])+'</td>'+cell(v[i][k]-v[1][k])+cell(t[i][k]-t[1][k])+'</tr>').join('')
+}
+document.querySelectorAll('input,select').forEach(x=>x.oninput=render);render()
+</script></html>

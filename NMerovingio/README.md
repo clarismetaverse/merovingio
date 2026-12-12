@@ -69,6 +69,10 @@ In particular, we want to observe paths such as:
 
 ## Files
 
+### Panoptikon v0.12 — come cambia il focus dopo il triangolo inscritto
+
+[Protocollo](experiments/open_directions/README.md) · [Risultati](experiments/open_directions/results/REPORT.md) · [Esperimento HTML da aprire in locale](experiments/open_directions/results/explore.html)
+
 ### Panoptikon v0.11 — dai triangoli alla corda di III.3
 
 - [Protocollo](experiments/chord_transfer/README.md) per proporre due segmenti nella figura di III.3 con una memoria di soli triangoli.
